@@ -3,142 +3,156 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://livroocastelodasmarias.netlify.app/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://livroocastelodasmarias.netlify.app/Capalivro.jpeg</image:loc>
       <image:title>Capa oficial de O Castelo das Marias — Romance Sobrenatural</image:title>
+      <image:caption>Compre O Castelo das Marias em e-book PDF por R$ 19,90 (de R$ 29,90). Pagamento à vista no cartão de crédito ou Pix.</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://livroocastelodasmarias.netlify.app/comprar/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
       <image:loc>https://livroocastelodasmarias.netlify.app/Capalivro.jpeg</image:loc>
       <image:title>Compre O Castelo das Marias em e-book PDF ou edição física</image:title>
+      <image:caption>Compre O Castelo das Marias em e-book PDF por R$ 19,90 (de R$ 29,90). Pagamento à vista no cartão de crédito ou Pix; entrega por e-mail após confirmação.</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://livroocastelodasmarias.netlify.app/livro/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
       <image:loc>https://livroocastelodasmarias.netlify.app/Adaga.jpeg</image:loc>
       <image:title>Capítulo 1 — Onde o Sangue Beija a Seda | O Castelo das Marias</image:title>
+      <image:caption>Leia o capítulo 1, “Onde o Sangue Beija a Seda”, de O Castelo das Marias. Acompanhe Joaquim neste romance sobrenatural de Junior Cristovam.</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://livroocastelodasmarias.netlify.app/livro/2/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://livroocastelodasmarias.netlify.app/Adaga.jpeg</image:loc>
       <image:title>Capítulo 2 — Faminto de Desejo | O Castelo das Marias</image:title>
+      <image:caption>Leia o capítulo 2, “Faminto de Desejo”, de O Castelo das Marias. Acompanhe Joaquim neste romance sobrenatural de Junior Cristovam.</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://livroocastelodasmarias.netlify.app/livro/3/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://livroocastelodasmarias.netlify.app/Adaga.jpeg</image:loc>
       <image:title>Capítulo 3 — Entre Covas e Promessas | O Castelo das Marias</image:title>
+      <image:caption>Leia o capítulo 3, “Entre Covas e Promessas”, de O Castelo das Marias. Acompanhe Joaquim neste romance sobrenatural de Junior Cristovam.</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://livroocastelodasmarias.netlify.app/livro/4/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://livroocastelodasmarias.netlify.app/Adaga.jpeg</image:loc>
       <image:title>Capítulo 4 — Ao cair da verdade | O Castelo das Marias</image:title>
+      <image:caption>Leia o capítulo 4, “Ao cair da verdade”, de O Castelo das Marias. Acompanhe Joaquim neste romance sobrenatural de Junior Cristovam.</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://livroocastelodasmarias.netlify.app/quiz/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://livroocastelodasmarias.netlify.app/Adaga.jpeg</image:loc>
       <image:title>Quiz dos Reinos de O Castelo das Marias</image:title>
+      <image:caption>Faça o quiz e descubra com qual dos quatro reinos de O Castelo das Marias sua alma ressoa: Lira, Natural, Cemitério ou Encruzilhada.</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://livroocastelodasmarias.netlify.app/reinos/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://livroocastelodasmarias.netlify.app/lira.jpeg</image:loc>
       <image:title>Os Quatro Reinos de O Castelo das Marias</image:title>
+      <image:caption>Conheça os reinos da Lira, Natural, Cemitério e Encruzilhada: mundos regidos por forças ancestrais no universo de O Castelo das Marias.</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://livroocastelodasmarias.netlify.app/lira/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://livroocastelodasmarias.netlify.app/guardiao-padilha.jpeg</image:loc>
       <image:title>Maria Padilha — Guardiã do Reino da Lira</image:title>
+      <image:caption>Governado por Maria Padilha, o Reino da Lira é a morada do desejo, da música e da soberania feminina no universo de O Castelo das Marias.</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://livroocastelodasmarias.netlify.app/natural/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://livroocastelodasmarias.netlify.app/guardiao-esdras.jpeg</image:loc>
       <image:title>Esdras — Guardião do Reino Natural</image:title>
+      <image:caption>Sob o olhar de Esdras, o Reino Natural pulsa entre árvores milenares e forças elementais, regido pelo princípio sagrado da troca.</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://livroocastelodasmarias.netlify.app/cemiterio/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://livroocastelodasmarias.netlify.app/guardiao-caveira.jpeg</image:loc>
       <image:title>Senhor Caveira — Guardião do Reino do Cemitério</image:title>
+      <image:caption>Conheça o Reino do Cemitério em O Castelo das Marias: um domínio de névoa, justiça e consequências, sob o julgamento do Senhor Caveira.</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://livroocastelodasmarias.netlify.app/encruzilhada/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://livroocastelodasmarias.netlify.app/guardiao-sete.jpeg</image:loc>
       <image:title>Sete — Guardião do Reino da Encruzilhada</image:title>
+      <image:caption>Conheça o Reino da Encruzilhada de O Castelo das Marias, onde caminhos e escolhas se cruzam sob a guarda do Sete da Encruzilhada.</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://livroocastelodasmarias.netlify.app/autor/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://livroocastelodasmarias.netlify.app/autor.jpeg</image:loc>
       <image:title>Junior Cristovam — Autor de O Castelo das Marias</image:title>
+      <image:caption>Conheça Junior Cristovam, autor de O Castelo das Marias, romance que une suspense, drama psicológico e fantasia sombria.</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://livroocastelodasmarias.netlify.app/galeria/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
       <image:loc>https://livroocastelodasmarias.netlify.app/carrossel/1.jpeg</image:loc>
       <image:title>Galeria de imagens de O Castelo das Marias</image:title>
+      <image:caption>Explore a galeria de O Castelo das Marias: clipe oficial, personagens, os quatro reinos e cenários que compõem o universo visual do romance.</image:caption>
     </image:image>
   </url>
 </urlset>

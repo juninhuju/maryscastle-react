@@ -54,6 +54,20 @@ function createBreadcrumbList(items) {
   };
 }
 
+function getImageObject(imageUrl, metadata) {
+  return {
+    "@type": "ImageObject",
+    "@id": `${imageUrl}#image`,
+    url: imageUrl,
+    contentUrl: imageUrl,
+    name: metadata.imageTitle || metadata.title,
+    caption: metadata.imageTitle || metadata.title,
+    description: metadata.description,
+    encodingFormat: "image/jpeg",
+    inLanguage: "pt-BR",
+  };
+}
+
 const routeMetadata = {
   "/": {
     title: "O Castelo das Marias | Livro PDF e físico",
@@ -216,6 +230,21 @@ export function getSeoMetadata(pathname) {
         : `${normalizedPath}/`;
   const canonicalUrl = `${siteUrl}${canonicalPath}`;
   const imageUrl = `${siteUrl}${metadata.image}`;
+  let imageWidth = 1024;
+  let imageHeight = 1024;
+  if (metadata.image === "/Capalivro.jpeg") {
+    imageWidth = 720;
+    imageHeight = 1276;
+  } else if (metadata.image === "/Adaga.jpeg") {
+    imageWidth = 3038;
+    imageHeight = 1376;
+  } else if (metadata.image === "/autor.jpeg") {
+    imageWidth = 1024;
+    imageHeight = 1024;
+  } else if (metadata.image.startsWith("/guardiao-")) {
+    imageWidth = 1536;
+    imageHeight = 1536;
+  }
 
   let structuredData = {
     "@context": "https://schema.org",
@@ -436,11 +465,23 @@ export function getSeoMetadata(pathname) {
     };
   }
 
+  if (structuredData["@graph"]) {
+    structuredData = {
+      ...structuredData,
+      "@graph": [
+        ...structuredData["@graph"],
+        getImageObject(imageUrl, metadata),
+      ],
+    };
+  }
+
   return {
     ...metadata,
     canonicalPath,
     canonicalUrl,
     imageUrl,
+    imageWidth,
+    imageHeight,
     isNotFound,
     noIndex: isNotFound,
     structuredData,

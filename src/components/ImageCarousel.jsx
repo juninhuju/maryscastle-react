@@ -93,6 +93,10 @@ function ImageCarousel() {
                 src={activeSlide.src}
                 alt={activeSlide.description}
                 className="carousel-image"
+                width="1024"
+                height="1024"
+                loading="eager"
+                decoding="async"
               />
             </picture>
           </figure>

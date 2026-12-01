@@ -15,12 +15,15 @@ function EbookPurchasePage() {
           aria-labelledby="ebook-purchase-title"
         >
           <div className="ebook-purchase-cover">
-            <img
-              src="/Capalivro.jpeg"
-              alt="Capa do livro O Castelo das Marias, de Junior Cristovam"
-              width="500"
-              height="750"
-            />
+            <picture>
+              <source srcSet="/Capalivro.webp" type="image/webp" />
+              <img
+                src="/Capalivro.jpeg"
+                alt="Capa do livro O Castelo das Marias, de Junior Cristovam"
+                width="720"
+                height="1276"
+              />
+            </picture>
           </div>
 
           <div className="ebook-purchase-copy">

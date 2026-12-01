@@ -15,20 +15,24 @@ function ReinosPage() {
         <div className="cards-grid">
           {reinos.map((reino) => (
             <article key={reino.slug} className="reino-card">
-              <picture className="card-image-frame">
-                <source
-                  srcSet={reino.imagemSrc.replace(/\.jpeg$/, ".webp")}
-                  type="image/webp"
-                />
-                <img
-                  src={reino.imagemSrc}
-                  alt={`Paisagem do Reino ${reino.titulo}`}
-                  className="card-img-top"
-                  loading="lazy"
-                  decoding="async"
-                />
+              <div className="card-image-frame">
+                <picture>
+                  <source
+                    srcSet={reino.imagemSrc.replace(/\.jpeg$/, ".webp")}
+                    type="image/webp"
+                  />
+                  <img
+                    src={reino.imagemSrc}
+                    alt={`Paisagem do Reino ${reino.titulo}`}
+                    className="card-img-top"
+                    width="1024"
+                    height="1024"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
                 <h2 className="card-image-title">{reino.titulo}</h2>
-              </picture>
+              </div>
               <div className="card-body">
                 <p className="card-text">{reino.guardiao}</p>
                 <p className="card-description">{reino.introducao}</p>

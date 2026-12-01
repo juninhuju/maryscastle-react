@@ -41,6 +41,10 @@ function KingdomPage() {
             src={guardiaoImages[reino.slug]?.jpeg}
             alt={`${reino.guardiao}, ${reino.tratamentoGuardiao.toLowerCase()} do Reino ${reino.titulo}`}
             className="guardian-image"
+            width="1536"
+            height="1536"
+            loading="lazy"
+            decoding="async"
           />
         </picture>
       </div>

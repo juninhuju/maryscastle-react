@@ -13,9 +13,11 @@ const app = (
 const normalizePath = (value = "") =>
   value === "/" ? "/" : value.replace(/\/+$/, "") || "/"
 
+const prerenderPath = rootElement.dataset.prerenderPath
+
 if (
-  normalizePath(rootElement.dataset.prerenderPath) ===
-  normalizePath(window.location.pathname)
+  prerenderPath &&
+  normalizePath(prerenderPath) === normalizePath(window.location.pathname)
 ) {
   hydrateRoot(rootElement, app)
 } else {

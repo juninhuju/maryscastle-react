@@ -53,7 +53,7 @@ export function VideoTrailerPlayer() {
           controls={hasStarted}
           playsInline
           preload="none"
-          poster="/Capalivro.jpeg"
+          poster="/capa-nova-poster.webp"
           width={720}
           height={1276}
           title="Clipe oficial de O Castelo das Marias"

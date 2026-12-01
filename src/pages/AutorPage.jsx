@@ -19,6 +19,8 @@ function AutorPage() {
             src="/autor.jpeg"
             alt="Junior Cristovam, escritor brasileiro autor do romance de fantasia O Castelo das Marias"
             className="author-photo"
+            width="1024"
+            height="1024"
           />
         </picture>
         <figcaption>

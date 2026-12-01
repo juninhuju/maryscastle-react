@@ -10,15 +10,6 @@ import { reinos } from "../data/reinos";
 function HomePage() {
   return (
     <main className="container-fluid page-home">
-      <section
-        className="home-commerce"
-        id="compra-livro"
-        aria-label="Compre o livro físico ou o e-book em PDF"
-      >
-        <BookPurchaseOptions compact />
-        <EbookPromotion compact />
-      </section>
-
       <section className="home-hero" aria-labelledby="home-title">
         <div className="home-hero-copy">
           <p className="section-kicker">Romance sobrenatural · fantasia gótica</p>
@@ -51,6 +42,15 @@ function HomePage() {
             Uma travessia por reinos sobrenaturais e horrores ocultos
           </span>
         </div>
+      </section>
+
+      <section
+        className="home-commerce"
+        id="compra-livro"
+        aria-label="Compre o livro físico ou o e-book em PDF"
+      >
+        <BookPurchaseOptions compact />
+        <EbookPromotion compact />
       </section>
 
       <Sinopse />
@@ -119,6 +119,8 @@ function HomePage() {
                 alt="Capa do primeiro capítulo do livro O Castelo das Marias"
                 className="chapter-cover"
                 loading="lazy"
+                width="3038"
+                height="1376"
               />
             </picture>
             <span className="chapter-cover-caption">

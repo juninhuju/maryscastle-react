@@ -117,6 +117,7 @@ function buildSitemapXml(routes, getSeoMetadata) {
     <image:image>
       <image:loc>${escapeHtml(metadata.imageUrl)}</image:loc>
       <image:title>${escapeHtml(metadata.imageTitle || metadata.title)}</image:title>
+      <image:caption>${escapeHtml(metadata.description)}</image:caption>
     </image:image>`
       : "";
 

@@ -5,17 +5,21 @@ function CardReino({ reino }) {
 
   return (
     <article className="reino-card">
-      <picture className="card-image-frame">
-        <source srcSet={webpSrc} type="image/webp" />
-        <img
-          loading="lazy"
-          decoding="async"
-          alt={`Imagem do Reino ${reino.titulo} de O Castelo das Marias`}
-          className="card-img-top"
-          src={reino.imagemSrc}
-        />
+      <div className="card-image-frame">
+        <picture>
+          <source srcSet={webpSrc} type="image/webp" />
+          <img
+            loading="lazy"
+            decoding="async"
+            width="1024"
+            height="1024"
+            alt={`Imagem do Reino ${reino.titulo} de O Castelo das Marias`}
+            className="card-img-top"
+            src={reino.imagemSrc}
+          />
+        </picture>
         <h2 className="card-image-title">{reino.titulo}</h2>
-      </picture>
+      </div>
 
       <div className="card-body">
         <p className="card-text">{reino.guardiao}</p>

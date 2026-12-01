@@ -20,6 +20,9 @@ function SEO() {
       title,
       description,
       imageUrl,
+      imageWidth,
+      imageHeight,
+      imageTitle,
       canonicalUrl,
       noIndex,
       structuredData,
@@ -39,11 +42,16 @@ function SEO() {
     setMetaAttribute("property", "og:type", "website");
     setMetaAttribute("property", "og:url", canonicalUrl);
     setMetaAttribute("property", "og:image", imageUrl);
+    setMetaAttribute("property", "og:image:secure_url", imageUrl);
+    setMetaAttribute("property", "og:image:alt", imageTitle || title);
+    setMetaAttribute("property", "og:image:width", String(imageWidth));
+    setMetaAttribute("property", "og:image:height", String(imageHeight));
     setMetaAttribute("property", "og:locale", "pt_BR");
     setMetaAttribute("name", "twitter:card", "summary_large_image");
     setMetaAttribute("name", "twitter:title", title);
     setMetaAttribute("name", "twitter:description", description);
     setMetaAttribute("name", "twitter:image", imageUrl);
+    setMetaAttribute("name", "twitter:image:alt", imageTitle || title);
 
     let canonical = document.head.querySelector('link[rel="canonical"]');
     if (!canonical) {

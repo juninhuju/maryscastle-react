@@ -4,15 +4,23 @@ const API_URL = "/api/comments";
 
 function Comentario() {
   const [comentarios, setComentarios] = useState([]);
-  const [carregando, setCarregando] = useState(true);
+  const [carregando, setCarregando] = useState(!import.meta.env.DEV);
   const [mostrarTodos, setMostrarTodos] = useState(false);
   const [novoComentario, setNovoComentario] = useState({ nome: "", texto: "" });
   const [enviando, setEnviando] = useState(false);
   const [erro, setErro] = useState("");
 
   const carregarComentarios = async () => {
+    if (import.meta.env.DEV) {
+      return true;
+    }
+
     try {
       const response = await fetch(API_URL, { cache: "no-store" });
+      const contentType = response.headers.get("content-type") || "";
+      if (!contentType.includes("application/json")) {
+        throw new Error("comments-api-unavailable");
+      }
       const data = await response.json();
       if (!response.ok) {
         throw new Error(data.error || "comments-unavailable");
@@ -31,7 +39,9 @@ function Comentario() {
       });
       return true;
     } catch (error) {
-      console.error("Erro ao carregar comentários:", error);
+      if (error instanceof Error && error.message !== "comments-api-unavailable") {
+        console.error("Erro ao carregar comentários:", error);
+      }
       startTransition(() => {
         setErro("Não foi possível carregar os comentários agora.");
       });
@@ -42,7 +52,9 @@ function Comentario() {
   };
 
   useEffect(() => {
-    carregarComentarios();
+    if (!import.meta.env.DEV) {
+      carregarComentarios();
+    }
   }, []);
 
   const comentariosVisiveis = mostrarTodos
@@ -60,6 +72,11 @@ function Comentario() {
       return;
     }
 
+    if (import.meta.env.DEV) {
+      setErro("Os comentários são publicados no ambiente Netlify.");
+      return;
+    }
+
     setEnviando(true);
     setErro("");
     try {
@@ -68,6 +85,10 @@ function Comentario() {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ nome, texto }),
       });
+      const contentType = response.headers.get("content-type") || "";
+      if (!contentType.includes("application/json")) {
+        throw new Error("comments-api-unavailable");
+      }
       const data = await response.json();
       if (!response.ok) {
         throw new Error(data.error || "comment-unavailable");
@@ -81,7 +102,9 @@ function Comentario() {
           : "Comentário publicado, mas não foi possível atualizar a lista.",
       );
     } catch (error) {
-      console.error("Erro ao adicionar comentário:", error);
+      if (error instanceof Error && error.message !== "comments-api-unavailable") {
+        console.error("Erro ao adicionar comentário:", error);
+      }
       setErro("Não foi possível adicionar o comentário agora.");
     } finally {
       setEnviando(false);

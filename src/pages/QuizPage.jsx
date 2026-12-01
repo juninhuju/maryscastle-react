@@ -463,6 +463,9 @@ function QuizPage() {
           <img
             src={imagensReinos[resultado.reino]}
             alt={`Guardião do Reino ${resultado.reino}`}
+            width="1024"
+            height="1024"
+            loading="lazy"
           />
           <section className="quiz-result-comparison">
             <h3>Sua personalidade e os habitantes deste reino</h3>
