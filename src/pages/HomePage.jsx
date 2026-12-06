@@ -112,17 +112,14 @@ function HomePage() {
             className="chapter-cover-link"
             aria-label="Ler os quatro primeiros capítulos de O Castelo das Marias"
           >
-            <picture>
-              <source srcSet="/Adaga.webp" type="image/webp" />
-              <img
-                src="/Adaga.jpeg"
-                alt="Capa do primeiro capítulo do livro O Castelo das Marias"
-                className="chapter-cover"
-                loading="lazy"
-                width="3038"
-                height="1376"
-              />
-            </picture>
+            <img
+              src="/Adaga.webp"
+              alt="Capa do primeiro capítulo do livro O Castelo das Marias"
+              className="chapter-cover"
+              loading="lazy"
+              width="3038"
+              height="1376"
+            />
             <span className="chapter-cover-caption">
               Começar a leitura <span aria-hidden="true">→</span>
             </span>

@@ -1,158 +1,335 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://livroocastelodasmarias.netlify.app/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://livroocastelodasmarias.netlify.app/Capalivro.jpeg</image:loc>
-      <image:title>Capa oficial de O Castelo das Marias — Romance Sobrenatural</image:title>
-      <image:caption>Compre O Castelo das Marias em e-book PDF por R$ 19,90 (de R$ 29,90). Pagamento à vista no cartão de crédito ou Pix.</image:caption>
+      <image:loc>https://livroocastelodasmarias.netlify.app/Capalivro.webp</image:loc>
+      <image:title>Capa oficial de O Castelo das Marias</image:title>
+      <image:caption>Capa do romance sobrenatural de Junior Cristovam.</image:caption>
     </image:image>
+    <image:image>
+      <image:loc>https://livroocastelodasmarias.netlify.app/Adaga.webp</image:loc>
+      <image:title>Capa da prévia dos quatro primeiros capítulos</image:title>
+      <image:caption>Imagem de apresentação da leitura gratuita de O Castelo das Marias.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://livroocastelodasmarias.netlify.app/lira.webp</image:loc>
+      <image:title>Reino Lira — O Castelo das Marias</image:title>
+      <image:caption>Governado por Maria Padilha, o Reino da Lira é a morada do desejo, da música e da soberania feminina. Um domínio onde o orgulho se desfaz em dança e onde apenas o mergulho em si mesmo permite renascer das cinzas.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://livroocastelodasmarias.netlify.app/natural.webp</image:loc>
+      <image:title>Reino Natural — O Castelo das Marias</image:title>
+      <image:caption>Sob o olhar atento de Esdras, o Reino Natural pulsa entre árvores milenares e águas misteriosas. É o refúgio onde magos e feiticeiros transmutam energias, cientes de que na natureza nada é dado — tudo é troca.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://livroocastelodasmarias.netlify.app/cemiterio.webp</image:loc>
+      <image:title>Reino Cemitério — O Castelo das Marias</image:title>
+      <image:caption>O Reino do Cemitério é o domínio inexorável do Senhor Caveira. Em um solo de névoa e silêncio perpétuo, cada sentença é cumprida sem misericórdia, obrigando cada alma a encarar o fruto do que semeou.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://livroocastelodasmarias.netlify.app/encruzilhada.webp</image:loc>
+      <image:title>Reino Encruzilhada — O Castelo das Marias</image:title>
+      <image:caption>Governado pelo Guardião Sete, o Reino da Encruzilhada é o ponto de encontro de todos os destinos. Entre ruas ardentes e capas que cortam a noite, você é livre para escolher, mas não para escapar das consequências.</image:caption>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://livroocastelodasmarias.netlify.app/Capalivro.webp</video:thumbnail_loc>
+      <video:title>Clipe oficial — O Castelo das Marias</video:title>
+      <video:description>Um vislumbre de 31 segundos pela travessia de Joaquim em O Castelo das Marias — onde sedução, magia e mistérios se entrelaçam a cada porta.</video:description>
+      <video:content_loc>https://livroocastelodasmarias.netlify.app/clipe.mp4</video:content_loc>
+      <video:duration>31</video:duration>
+      <video:publication_date>2026-12-06T00:00:00-03:00</video:publication_date>
+      <video:category>Fantasia gótica</video:category>
+      <video:tag>O Castelo das Marias</video:tag>
+      <video:tag>Clipe oficial</video:tag>
+      <video:tag>Romance sobrenatural</video:tag>
+      <video:tag>Fantasia gótica</video:tag>
+      <video:tag>Joaquim</video:tag>
+      <video:uploader info="https://livroocastelodasmarias.netlify.app/autor/">Junior Cristovam</video:uploader>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
   </url>
   <url>
     <loc>https://livroocastelodasmarias.netlify.app/comprar/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
-      <image:loc>https://livroocastelodasmarias.netlify.app/Capalivro.jpeg</image:loc>
-      <image:title>Compre O Castelo das Marias em e-book PDF ou edição física</image:title>
-      <image:caption>Compre O Castelo das Marias em e-book PDF por R$ 19,90 (de R$ 29,90). Pagamento à vista no cartão de crédito ou Pix; entrega por e-mail após confirmação.</image:caption>
+      <image:loc>https://livroocastelodasmarias.netlify.app/Capalivro.webp</image:loc>
+      <image:title>Capa do e-book O Castelo das Marias</image:title>
+      <image:caption>Capa da edição digital em PDF de O Castelo das Marias.</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://livroocastelodasmarias.netlify.app/livro/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
-      <image:loc>https://livroocastelodasmarias.netlify.app/Adaga.jpeg</image:loc>
+      <image:loc>https://livroocastelodasmarias.netlify.app/Adaga.webp</image:loc>
       <image:title>Capítulo 1 — Onde o Sangue Beija a Seda | O Castelo das Marias</image:title>
       <image:caption>Leia o capítulo 1, “Onde o Sangue Beija a Seda”, de O Castelo das Marias. Acompanhe Joaquim neste romance sobrenatural de Junior Cristovam.</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://livroocastelodasmarias.netlify.app/livro/2/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://livroocastelodasmarias.netlify.app/Adaga.jpeg</image:loc>
+      <image:loc>https://livroocastelodasmarias.netlify.app/Adaga.webp</image:loc>
       <image:title>Capítulo 2 — Faminto de Desejo | O Castelo das Marias</image:title>
       <image:caption>Leia o capítulo 2, “Faminto de Desejo”, de O Castelo das Marias. Acompanhe Joaquim neste romance sobrenatural de Junior Cristovam.</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://livroocastelodasmarias.netlify.app/livro/3/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://livroocastelodasmarias.netlify.app/Adaga.jpeg</image:loc>
+      <image:loc>https://livroocastelodasmarias.netlify.app/Adaga.webp</image:loc>
       <image:title>Capítulo 3 — Entre Covas e Promessas | O Castelo das Marias</image:title>
       <image:caption>Leia o capítulo 3, “Entre Covas e Promessas”, de O Castelo das Marias. Acompanhe Joaquim neste romance sobrenatural de Junior Cristovam.</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://livroocastelodasmarias.netlify.app/livro/4/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://livroocastelodasmarias.netlify.app/Adaga.jpeg</image:loc>
+      <image:loc>https://livroocastelodasmarias.netlify.app/Adaga.webp</image:loc>
       <image:title>Capítulo 4 — Ao cair da verdade | O Castelo das Marias</image:title>
       <image:caption>Leia o capítulo 4, “Ao cair da verdade”, de O Castelo das Marias. Acompanhe Joaquim neste romance sobrenatural de Junior Cristovam.</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://livroocastelodasmarias.netlify.app/quiz/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://livroocastelodasmarias.netlify.app/Adaga.jpeg</image:loc>
+      <image:loc>https://livroocastelodasmarias.netlify.app/Adaga.webp</image:loc>
       <image:title>Quiz dos Reinos de O Castelo das Marias</image:title>
       <image:caption>Faça o quiz e descubra com qual dos quatro reinos de O Castelo das Marias sua alma ressoa: Lira, Natural, Cemitério ou Encruzilhada.</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://livroocastelodasmarias.netlify.app/reinos/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://livroocastelodasmarias.netlify.app/lira.jpeg</image:loc>
-      <image:title>Os Quatro Reinos de O Castelo das Marias</image:title>
-      <image:caption>Conheça os reinos da Lira, Natural, Cemitério e Encruzilhada: mundos regidos por forças ancestrais no universo de O Castelo das Marias.</image:caption>
+      <image:loc>https://livroocastelodasmarias.netlify.app/lira.webp</image:loc>
+      <image:title>Reino Lira — O Castelo das Marias</image:title>
+      <image:caption>Governado por Maria Padilha, o Reino da Lira é a morada do desejo, da música e da soberania feminina. Um domínio onde o orgulho se desfaz em dança e onde apenas o mergulho em si mesmo permite renascer das cinzas.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://livroocastelodasmarias.netlify.app/natural.webp</image:loc>
+      <image:title>Reino Natural — O Castelo das Marias</image:title>
+      <image:caption>Sob o olhar atento de Esdras, o Reino Natural pulsa entre árvores milenares e águas misteriosas. É o refúgio onde magos e feiticeiros transmutam energias, cientes de que na natureza nada é dado — tudo é troca.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://livroocastelodasmarias.netlify.app/cemiterio.webp</image:loc>
+      <image:title>Reino Cemitério — O Castelo das Marias</image:title>
+      <image:caption>O Reino do Cemitério é o domínio inexorável do Senhor Caveira. Em um solo de névoa e silêncio perpétuo, cada sentença é cumprida sem misericórdia, obrigando cada alma a encarar o fruto do que semeou.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://livroocastelodasmarias.netlify.app/encruzilhada.webp</image:loc>
+      <image:title>Reino Encruzilhada — O Castelo das Marias</image:title>
+      <image:caption>Governado pelo Guardião Sete, o Reino da Encruzilhada é o ponto de encontro de todos os destinos. Entre ruas ardentes e capas que cortam a noite, você é livre para escolher, mas não para escapar das consequências.</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://livroocastelodasmarias.netlify.app/lira/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://livroocastelodasmarias.netlify.app/guardiao-padilha.jpeg</image:loc>
+      <image:loc>https://livroocastelodasmarias.netlify.app/guardiao-padilha.webp</image:loc>
       <image:title>Maria Padilha — Guardiã do Reino da Lira</image:title>
       <image:caption>Governado por Maria Padilha, o Reino da Lira é a morada do desejo, da música e da soberania feminina no universo de O Castelo das Marias.</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://livroocastelodasmarias.netlify.app/natural/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://livroocastelodasmarias.netlify.app/guardiao-esdras.jpeg</image:loc>
+      <image:loc>https://livroocastelodasmarias.netlify.app/guardiao-esdras.webp</image:loc>
       <image:title>Esdras — Guardião do Reino Natural</image:title>
       <image:caption>Sob o olhar de Esdras, o Reino Natural pulsa entre árvores milenares e forças elementais, regido pelo princípio sagrado da troca.</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://livroocastelodasmarias.netlify.app/cemiterio/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://livroocastelodasmarias.netlify.app/guardiao-caveira.jpeg</image:loc>
+      <image:loc>https://livroocastelodasmarias.netlify.app/guardiao-caveira.webp</image:loc>
       <image:title>Senhor Caveira — Guardião do Reino do Cemitério</image:title>
       <image:caption>Conheça o Reino do Cemitério em O Castelo das Marias: um domínio de névoa, justiça e consequências, sob o julgamento do Senhor Caveira.</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://livroocastelodasmarias.netlify.app/encruzilhada/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://livroocastelodasmarias.netlify.app/guardiao-sete.jpeg</image:loc>
+      <image:loc>https://livroocastelodasmarias.netlify.app/guardiao-sete.webp</image:loc>
       <image:title>Sete — Guardião do Reino da Encruzilhada</image:title>
       <image:caption>Conheça o Reino da Encruzilhada de O Castelo das Marias, onde caminhos e escolhas se cruzam sob a guarda do Sete da Encruzilhada.</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://livroocastelodasmarias.netlify.app/autor/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://livroocastelodasmarias.netlify.app/autor.jpeg</image:loc>
+      <image:loc>https://livroocastelodasmarias.netlify.app/autor.webp</image:loc>
       <image:title>Junior Cristovam — Autor de O Castelo das Marias</image:title>
       <image:caption>Conheça Junior Cristovam, autor de O Castelo das Marias, romance que une suspense, drama psicológico e fantasia sombria.</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://livroocastelodasmarias.netlify.app/galeria/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>
-      <image:loc>https://livroocastelodasmarias.netlify.app/carrossel/1.jpeg</image:loc>
-      <image:title>Galeria de imagens de O Castelo das Marias</image:title>
-      <image:caption>Explore a galeria de O Castelo das Marias: clipe oficial, personagens, os quatro reinos e cenários que compõem o universo visual do romance.</image:caption>
+      <image:loc>https://livroocastelodasmarias.netlify.app/carrossel/1.webp</image:loc>
+      <image:title>Imagem 1 — Galeria de O Castelo das Marias</image:title>
+      <image:caption>Joaquim atravessa uma rua antiga coberta pela névoa.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://livroocastelodasmarias.netlify.app/carrossel/2.webp</image:loc>
+      <image:title>Imagem 2 — Galeria de O Castelo das Marias</image:title>
+      <image:caption>Moradores e viajantes se reúnem diante de um castelo iluminado.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://livroocastelodasmarias.netlify.app/carrossel/3.webp</image:loc>
+      <image:title>Imagem 3 — Galeria de O Castelo das Marias</image:title>
+      <image:caption>Um homem de capa vermelha caminha sob a lua em uma rua deserta.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://livroocastelodasmarias.netlify.app/carrossel/4.webp</image:loc>
+      <image:title>Imagem 4 — Galeria de O Castelo das Marias</image:title>
+      <image:caption>Uma figura vestida de vermelho segura um tridente em uma rua iluminada.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://livroocastelodasmarias.netlify.app/carrossel/5.webp</image:loc>
+      <image:title>Imagem 5 — Galeria de O Castelo das Marias</image:title>
+      <image:caption>Um ancião compartilha a leitura com uma criança em um campo ensolarado.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://livroocastelodasmarias.netlify.app/carrossel/6.webp</image:loc>
+      <image:title>Imagem 6 — Galeria de O Castelo das Marias</image:title>
+      <image:caption>Um casal se aproxima em uma sala iluminada por velas.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://livroocastelodasmarias.netlify.app/carrossel/7.webp</image:loc>
+      <image:title>Imagem 7 — Galeria de O Castelo das Marias</image:title>
+      <image:caption>Um homem segura um tridente enquanto figuras o observam à luz de velas.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://livroocastelodasmarias.netlify.app/carrossel/8.webp</image:loc>
+      <image:title>Imagem 8 — Galeria de O Castelo das Marias</image:title>
+      <image:caption>Um viajante encara um portal mágico no meio de uma floresta.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://livroocastelodasmarias.netlify.app/carrossel/9.webp</image:loc>
+      <image:title>Imagem 9 — Galeria de O Castelo das Marias</image:title>
+      <image:caption>Figuras encapuzadas formam uma procissão em um salão antigo.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://livroocastelodasmarias.netlify.app/carrossel/10.webp</image:loc>
+      <image:title>Imagem 10 — Galeria de O Castelo das Marias</image:title>
+      <image:caption>Uma mulher vestida de vermelho posa diante da lua com um tridente.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://livroocastelodasmarias.netlify.app/carrossel/11.webp</image:loc>
+      <image:title>Imagem 11 — Galeria de O Castelo das Marias</image:title>
+      <image:caption>Um homem imponente conversa com mulheres em uma sala de tons púrpura.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://livroocastelodasmarias.netlify.app/carrossel/12.webp</image:loc>
+      <image:title>Imagem 12 — Galeria de O Castelo das Marias</image:title>
+      <image:caption>Uma figura encapuzada contempla um cemitério sob a lua vermelha.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://livroocastelodasmarias.netlify.app/carrossel/13.webp</image:loc>
+      <image:title>Imagem 13 — Galeria de O Castelo das Marias</image:title>
+      <image:caption>Três figuras encapuzadas vigiam um caminho diante de um cemitério.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://livroocastelodasmarias.netlify.app/carrossel/14.webp</image:loc>
+      <image:title>Imagem 14 — Galeria de O Castelo das Marias</image:title>
+      <image:caption>Um casal troca olhares em uma igreja iluminada pelo sol.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://livroocastelodasmarias.netlify.app/carrossel/15.webp</image:loc>
+      <image:title>Imagem 15 — Galeria de O Castelo das Marias</image:title>
+      <image:caption>Uma viajante de capa roxa segue por um campo em direção a um castelo.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://livroocastelodasmarias.netlify.app/carrossel/16.webp</image:loc>
+      <image:title>Imagem 16 — Galeria de O Castelo das Marias</image:title>
+      <image:caption>Figuras de caveira se reúnem diante de um mausoléu.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://livroocastelodasmarias.netlify.app/carrossel/17.webp</image:loc>
+      <image:title>Imagem 17 — Galeria de O Castelo das Marias</image:title>
+      <image:caption>Uma carruagem cruza uma rua antiga ao entardecer.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://livroocastelodasmarias.netlify.app/carrossel/18.webp</image:loc>
+      <image:title>Imagem 18 — Galeria de O Castelo das Marias</image:title>
+      <image:caption>Um viajante encapuzado caminha entre árvores sob a lua.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://livroocastelodasmarias.netlify.app/carrossel/19.webp</image:loc>
+      <image:title>Imagem 19 — Galeria de O Castelo das Marias</image:title>
+      <image:caption>Um homem participa de um ritual diante de uma árvore marcada por símbolos.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://livroocastelodasmarias.netlify.app/carrossel/20.webp</image:loc>
+      <image:title>Imagem 20 — Galeria de O Castelo das Marias</image:title>
+      <image:caption>Um homem de capa vermelha percorre uma rua iluminada à noite.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://livroocastelodasmarias.netlify.app/carrossel/21.webp</image:loc>
+      <image:title>Imagem 21 — Galeria de O Castelo das Marias</image:title>
+      <image:caption>Um grupo de viajantes e guerreiros se reúne diante de um castelo.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://livroocastelodasmarias.netlify.app/carrossel/22.webp</image:loc>
+      <image:title>Imagem 22 — Galeria de O Castelo das Marias</image:title>
+      <image:caption>Uma figura observa um exército em uma paisagem sob a lua vermelha.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://livroocastelodasmarias.netlify.app/carrossel/23.webp</image:loc>
+      <image:title>Imagem 23 — Galeria de O Castelo das Marias</image:title>
+      <image:caption>Um guardião de verde recebe visitantes em uma floresta.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://livroocastelodasmarias.netlify.app/carrossel/24.webp</image:loc>
+      <image:title>Imagem 24 — Galeria de O Castelo das Marias</image:title>
+      <image:caption>Um casal encapuzado permanece junto em uma floresta à luz de velas.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://livroocastelodasmarias.netlify.app/carrossel/25.webp</image:loc>
+      <image:title>Imagem 25 — Galeria de O Castelo das Marias</image:title>
+      <image:caption>Um homem corre por uma rua cercado por figuras sombrias.</image:caption>
     </image:image>
   </url>
 </urlset>

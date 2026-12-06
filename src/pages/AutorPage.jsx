@@ -13,16 +13,13 @@ function AutorPage() {
       </p>
 
       <figure className="author-figure">
-        <picture>
-          <source srcSet="/autor.webp" type="image/webp" />
-          <img
-            src="/autor.jpeg"
-            alt="Junior Cristovam, escritor brasileiro autor do romance de fantasia O Castelo das Marias"
-            className="author-photo"
-            width="1024"
-            height="1024"
-          />
-        </picture>
+        <img
+          src="/autor.webp"
+          alt="Junior Cristovam, escritor brasileiro autor do romance de fantasia O Castelo das Marias"
+          className="author-photo"
+          width="1024"
+          height="1024"
+        />
         <figcaption>
           Junior Cristovam, autor de <em>O Castelo das Marias</em>
         </figcaption>

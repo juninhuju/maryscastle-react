@@ -52,10 +52,10 @@ export function VideoTrailerPlayer() {
           className="video-trailer-player"
           controls={hasStarted}
           playsInline
-          preload="none"
-          poster="/capa-nova-poster.webp"
-          width={720}
-          height={1276}
+          preload="metadata"
+          poster="/Capalivro.webp"
+          width={1080}
+          height={1920}
           title="Clipe oficial de O Castelo das Marias"
           aria-label="Clipe promocional do livro O Castelo das Marias"
           onPlay={handleVideoPlay}
@@ -66,20 +66,31 @@ export function VideoTrailerPlayer() {
         </video>
 
         {!hasStarted && !hasError && (
-          <button
-            type="button"
-            className="video-trailer-overlay"
-            onClick={handleOverlayPlay}
-            aria-label="Assistir ao clipe oficial de O Castelo das Marias (36 segundos)"
-          >
-            <span className="video-trailer-play-circle" aria-hidden="true">
-              <svg viewBox="0 0 24 24" focusable="false">
-                <path d="M8 5.5v13l11-6.5-11-6.5z" />
-              </svg>
-            </span>
-            <span className="video-trailer-play-label">Assistir ao clipe</span>
-            <span className="video-trailer-duration">0:36</span>
-          </button>
+          <>
+            <img
+              src="/Capalivro.webp"
+              alt=""
+              aria-hidden="true"
+              className="video-trailer-poster"
+              width={720}
+              height={1276}
+              decoding="async"
+            />
+            <button
+              type="button"
+              className="video-trailer-overlay"
+              onClick={handleOverlayPlay}
+              aria-label="Assistir ao clipe oficial de O Castelo das Marias (31 segundos)"
+            >
+              <span className="video-trailer-play-circle" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false">
+                  <path d="M8 5.5v13l11-6.5-11-6.5z" />
+                </svg>
+              </span>
+              <span className="video-trailer-play-label">Assistir ao clipe</span>
+              <span className="video-trailer-duration">0:31</span>
+            </button>
+          </>
         )}
       </div>
 
@@ -104,7 +115,7 @@ function VideoTrailerSection() {
         <p className="section-kicker">Clipe oficial · Vídeo</p>
         <h2 id={titleId}>O Castelo em movimento</h2>
         <p className="video-trailer-lead">
-          Um vislumbre de 36 segundos pela travessia de Joaquim em{" "}
+          Um vislumbre de 31 segundos pela travessia de Joaquim em{" "}
           <em>O Castelo das Marias</em> — onde sedução, magia e mistérios se
           entrelaçam a cada porta.
         </p>

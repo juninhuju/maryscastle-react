@@ -108,30 +108,52 @@ function applyMetadata(html, metadata) {
   );
 }
 
-function buildSitemapXml(routes, getSeoMetadata) {
+function buildSitemapXml(routes, getSeoMetadata, bookTrailerVideo) {
   const lastmod = new Date().toISOString().slice(0, 10);
   const entries = routes.map((route) => {
     const metadata = getSeoMetadata(route);
-    const imageBlock = metadata.imageUrl
-      ? `
+    const imageBlock = metadata.sitemapImages
+      .map(
+        (image) => `
     <image:image>
-      <image:loc>${escapeHtml(metadata.imageUrl)}</image:loc>
-      <image:title>${escapeHtml(metadata.imageTitle || metadata.title)}</image:title>
-      <image:caption>${escapeHtml(metadata.description)}</image:caption>
-    </image:image>`
-      : "";
+      <image:loc>${escapeHtml(image.url)}</image:loc>
+      <image:title>${escapeHtml(image.title)}</image:title>
+      <image:caption>${escapeHtml(image.caption)}</image:caption>
+    </image:image>`,
+      )
+      .join("");
+    const videoTags = (bookTrailerVideo?.tags || [])
+      .map((tag) => `      <video:tag>${escapeHtml(tag)}</video:tag>`)
+      .join("\n");
+    const videoBlock =
+      metadata.canonicalPath === "/" && bookTrailerVideo
+        ? `
+    <video:video>
+      <video:thumbnail_loc>${escapeHtml(bookTrailerVideo.thumbnailUrl)}</video:thumbnail_loc>
+      <video:title>${escapeHtml(bookTrailerVideo.name)}</video:title>
+      <video:description>${escapeHtml(bookTrailerVideo.description)}</video:description>
+      <video:content_loc>${escapeHtml(bookTrailerVideo.contentUrl)}</video:content_loc>
+      <video:duration>${bookTrailerVideo.durationSeconds}</video:duration>
+      <video:publication_date>${escapeHtml(bookTrailerVideo.uploadDate)}</video:publication_date>
+      <video:category>${escapeHtml(bookTrailerVideo.category)}</video:category>
+${videoTags}
+      <video:uploader info="${escapeHtml(bookTrailerVideo.uploaderUrl)}">${escapeHtml(bookTrailerVideo.uploader)}</video:uploader>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>`
+        : "";
 
     return `  <url>
     <loc>${escapeHtml(metadata.canonicalUrl)}</loc>
     <lastmod>${lastmod}</lastmod>
     <changefreq>${metadata.changefreq || "monthly"}</changefreq>
-    <priority>${metadata.priority || "0.8"}</priority>${imageBlock}
+    <priority>${metadata.priority || "0.8"}</priority>${imageBlock}${videoBlock}
   </url>`;
   });
 
   return `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
 ${entries.join("\n")}
 </urlset>
 `;
@@ -143,11 +165,13 @@ const vite = await createServer({
 });
 
 try {
-  const [{ AppContent }, { getSeoMetadata, prerenderPaths }] =
-    await Promise.all([
-      vite.ssrLoadModule("/src/App.jsx"),
-      vite.ssrLoadModule("/src/data/seo.js"),
-    ]);
+  const [
+    { AppContent },
+    { bookTrailerVideo, getSeoMetadata, prerenderPaths },
+  ] = await Promise.all([
+    vite.ssrLoadModule("/src/App.jsx"),
+    vite.ssrLoadModule("/src/data/seo.js"),
+  ]);
 
   for (const route of prerenderPaths) {
     const metadata = getSeoMetadata(route);
@@ -177,7 +201,11 @@ try {
     await writeFile(join(routeDirectory, "index.html"), routeHtml);
   }
 
-  const sitemapXml = buildSitemapXml(prerenderPaths, getSeoMetadata);
+  const sitemapXml = buildSitemapXml(
+    prerenderPaths,
+    getSeoMetadata,
+    bookTrailerVideo,
+  );
   await Promise.all([
     writeFile(join(outputDirectory, "sitemap.xml"), sitemapXml),
     writeFile(join(publicDirectory, "sitemap.xml"), sitemapXml),

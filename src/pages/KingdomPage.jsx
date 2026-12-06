@@ -3,10 +3,10 @@ import { reinoMap, reinos } from "../data/reinos";
 import NotFoundPage from "./NotFoundPage";
 
 const guardiaoImages = {
-  lira: { jpeg: "/guardiao-padilha.jpeg", webp: "/guardiao-padilha.webp" },
-  natural: { jpeg: "/guardiao-esdras.jpeg", webp: "/guardiao-esdras.webp" },
-  cemiterio: { jpeg: "/guardiao-caveira.jpeg", webp: "/guardiao-caveira.webp" },
-  encruzilhada: { jpeg: "/guardiao-sete.jpeg", webp: "/guardiao-sete.webp" },
+  lira: "/guardiao-padilha.webp",
+  natural: "/guardiao-esdras.webp",
+  cemiterio: "/guardiao-caveira.webp",
+  encruzilhada: "/guardiao-sete.webp",
 };
 
 function KingdomPage() {
@@ -35,18 +35,15 @@ function KingdomPage() {
       <p className="lead">{reino.introducao}</p>
 
       <div className="kingdom-hero-image">
-        <picture>
-          <source srcSet={guardiaoImages[reino.slug]?.webp} type="image/webp" />
-          <img
-            src={guardiaoImages[reino.slug]?.jpeg}
-            alt={`${reino.guardiao}, ${reino.tratamentoGuardiao.toLowerCase()} do Reino ${reino.titulo}`}
-            className="guardian-image"
-            width="1536"
-            height="1536"
-            loading="lazy"
-            decoding="async"
-          />
-        </picture>
+        <img
+          src={guardiaoImages[reino.slug]}
+          alt={`${reino.guardiao}, ${reino.tratamentoGuardiao.toLowerCase()} do Reino ${reino.titulo}`}
+          className="guardian-image"
+          width="1536"
+          height="1536"
+          loading="lazy"
+          decoding="async"
+        />
       </div>
 
       <section

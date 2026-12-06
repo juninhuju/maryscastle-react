@@ -1,23 +1,18 @@
 import { Link } from "react-router-dom";
 
 function CardReino({ reino }) {
-  const webpSrc = reino.imagemSrc.replace(/\.jpeg$/, ".webp");
-
   return (
     <article className="reino-card">
       <div className="card-image-frame">
-        <picture>
-          <source srcSet={webpSrc} type="image/webp" />
-          <img
-            loading="lazy"
-            decoding="async"
-            width="1024"
-            height="1024"
-            alt={`Imagem do Reino ${reino.titulo} de O Castelo das Marias`}
-            className="card-img-top"
-            src={reino.imagemSrc}
-          />
-        </picture>
+        <img
+          loading="lazy"
+          decoding="async"
+          width="1024"
+          height="1024"
+          alt={`Imagem do Reino ${reino.titulo} de O Castelo das Marias`}
+          className="card-img-top"
+          src={reino.imagemSrc}
+        />
         <h2 className="card-image-title">{reino.titulo}</h2>
       </div>
 

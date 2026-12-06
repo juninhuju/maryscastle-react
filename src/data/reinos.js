@@ -3,7 +3,7 @@ export const reinos = [
     titulo: "Lira",
     guardiao: "Maria Padilha",
     tratamentoGuardiao: "Guardiã",
-    imagemSrc: "/lira.jpeg",
+    imagemSrc: "/lira.webp",
     rota: "/lira/",
     slug: "lira",
     principios:
@@ -26,7 +26,7 @@ export const reinos = [
     titulo: "Natural",
     guardiao: "Esdras",
     tratamentoGuardiao: "Guardião",
-    imagemSrc: "/natural.jpeg",
+    imagemSrc: "/natural.webp",
     rota: "/natural/",
     slug: "natural",
     principios:
@@ -46,7 +46,7 @@ export const reinos = [
     titulo: "Cemitério",
     guardiao: "Senhor Caveira",
     tratamentoGuardiao: "Guardião",
-    imagemSrc: "/cemiterio.jpeg",
+    imagemSrc: "/cemiterio.webp",
     rota: "/cemiterio/",
     slug: "cemiterio",
     principios:
@@ -66,7 +66,7 @@ export const reinos = [
     titulo: "Encruzilhada",
     guardiao: "Sete",
     tratamentoGuardiao: "Guardião",
-    imagemSrc: "/encruzilhada.jpeg",
+    imagemSrc: "/encruzilhada.webp",
     rota: "/encruzilhada/",
     slug: "encruzilhada",
     principios:

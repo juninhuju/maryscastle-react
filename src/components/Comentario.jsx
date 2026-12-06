@@ -4,7 +4,9 @@ const API_URL = "/api/comments";
 
 function Comentario() {
   const [comentarios, setComentarios] = useState([]);
-  const [carregando, setCarregando] = useState(!import.meta.env.DEV);
+  const [carregando, setCarregando] = useState(
+    import.meta.env.SSR || !import.meta.env.DEV,
+  );
   const [mostrarTodos, setMostrarTodos] = useState(false);
   const [novoComentario, setNovoComentario] = useState({ nome: "", texto: "" });
   const [enviando, setEnviando] = useState(false);

@@ -130,7 +130,7 @@ button {
 
 .home-hero {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(260px, 330px);
+  grid-template-columns: minmax(0, 1fr) minmax(280px, 360px);
   align-items: center;
   gap: clamp(2rem, 6vw, 5rem);
   width: 100%;
@@ -366,7 +366,7 @@ button {
 .home-cover-frame {
   position: relative;
   isolation: isolate;
-  width: min(100%, 350px);
+  width: min(100%, 360px);
   justify-self: center;
   margin: 0;
   padding: 0.35rem 0 1.1rem;
@@ -1828,11 +1828,16 @@ button {
 }
 
 .carousel-image {
-  width: min(100%, 400px);
-  height: 400px;
-  object-fit: cover;
+  display: block;
+  width: min(100%, 540px, 60vh);
+  height: auto;
+  max-width: 100%;
+  max-height: none;
+  margin: 0 auto;
+  object-fit: contain;
+  border: 1px solid color-mix(in srgb, var(--antiquegold) 28%, transparent);
   border-radius: 10px;
-  box-shadow: 0 0 20px color-mix(in srgb, var(--antiquegold) 28%, transparent);
+  box-shadow: 0 16px 38px rgb(0 0 0 / 38%);
 }
 
 .carousel-control {
@@ -2114,11 +2119,6 @@ button {
   .carousel-stage {
     min-height: 280px;
   }
-
-  .carousel-image {
-    width: 250px;
-    height: 250px;
-  }
 }
 
 @media (max-width: 480px) {
@@ -2187,12 +2187,7 @@ button {
 
   .carousel-stage {
     min-height: 240px;
-    padding: 0.5rem;
-  }
-
-  .carousel-image {
-    width: min(100%, 220px);
-    height: 220px;
+    padding: 0.75rem 3rem;
   }
 
   .carousel-control {
@@ -2370,8 +2365,9 @@ button {
 }
 
 .carousel-stage {
-  min-height: 0;
-  height: min(68vh, 680px);
+  min-height: min(56vh, 460px);
+  height: auto;
+  padding: clamp(1rem, 2.5vw, 1.75rem) clamp(3.5rem, 8vw, 5rem);
   border-color: color-mix(in srgb, var(--antiquegold) 38%, transparent);
   border-radius: var(--radius-card);
   background:
@@ -2380,10 +2376,15 @@ button {
 }
 
 .carousel-image {
-  width: min(100%, 520px);
-  height: min(62vh, 600px);
+  display: block;
+  width: min(100%, 540px, 60vh);
+  height: auto;
+  max-width: 100%;
+  max-height: none;
+  margin: 0 auto;
   object-fit: contain;
-  border-radius: 4px;
+  border: 1px solid color-mix(in srgb, var(--antiquegold) 28%, transparent);
+  border-radius: 10px;
   box-shadow: 0 16px 38px rgb(0 0 0 / 38%);
 }
 
@@ -2696,12 +2697,15 @@ button {
   }
 
   .carousel-stage {
-    height: min(60vh, 520px);
-    padding: 0.5rem;
+    min-height: 260px;
+    height: auto;
+    padding: 0.75rem 2.75rem;
   }
 
   .carousel-image {
-    height: min(54vh, 460px);
+    width: min(100%, 420px, 56vh);
+    height: auto;
+    max-height: none;
   }
 
   .livro-page .capitulo p {
@@ -4116,9 +4120,10 @@ button {
 }
 
 .carousel-figure {
-  display: grid;
-  justify-items: center;
+  display: block;
+  width: 100%;
   margin: 0;
+  text-align: center;
 }
 
 @media (max-width: 768px) {
@@ -4167,7 +4172,7 @@ button {
   width: 100%;
   max-width: 1080px;
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(240px, 310px);
+  grid-template-columns: minmax(0, 1fr) minmax(260px, 340px);
   align-items: center;
   gap: clamp(1.5rem, 4vw, 3rem);
   margin: 0 auto 4rem;
@@ -4234,7 +4239,7 @@ button {
   position: relative;
   isolation: isolate;
   width: 100%;
-  max-width: 310px;
+  max-width: 340px;
   justify-self: center;
 }
 
@@ -4252,7 +4257,7 @@ button {
 
 .video-trailer-frame {
   position: relative;
-  width: min(100%, calc(min(74vh, 550px) * 720 / 1276));
+  width: min(100%, 340px);
   aspect-ratio: 720 / 1276;
   margin: 0 auto;
   overflow: hidden;
@@ -4264,12 +4269,19 @@ button {
     0 0 26px color-mix(in srgb, var(--antiquegold) 12%, transparent);
 }
 
-.video-trailer-player {
+.video-trailer-player,
+.video-trailer-poster {
+  position: absolute;
+  inset: 0;
   display: block;
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   background: var(--blackabsolut);
+}
+
+.video-trailer-poster {
+  pointer-events: none;
 }
 
 .video-trailer-overlay {

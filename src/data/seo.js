@@ -1,10 +1,35 @@
 import capitulos from "./capitulos.json";
 import { ebookProduct } from "./bookStores";
+import { galleryImages } from "./galleryImages";
 import { reinos } from "./reinos";
 
 const siteName = "O Castelo das Marias";
 export const siteUrl = "https://livroocastelodasmarias.netlify.app";
 const bookCoverUrl = `${siteUrl}/Capalivro.jpeg`;
+
+function sitemapImage(path, title, caption) {
+  return {
+    url: `${siteUrl}${path}`,
+    title,
+    caption,
+  };
+}
+
+const kingdomSitemapImages = reinos.map((reino) =>
+  sitemapImage(
+    reino.imagemSrc,
+    `Reino ${reino.titulo} — O Castelo das Marias`,
+    reino.introducao,
+  ),
+);
+
+const gallerySitemapImages = galleryImages.map((image) =>
+  sitemapImage(
+    image.src,
+    `Imagem ${image.id} — Galeria de O Castelo das Marias`,
+    image.description,
+  ),
+);
 
 function getBookStructuredData(description) {
   return {
@@ -26,19 +51,52 @@ function getBookStructuredData(description) {
   };
 }
 
+export const bookTrailerVideo = {
+  name: "Clipe oficial — O Castelo das Marias",
+  description:
+    "Um vislumbre de 31 segundos pela travessia de Joaquim em O Castelo das Marias — onde sedução, magia e mistérios se entrelaçam a cada porta.",
+  thumbnailUrl: `${siteUrl}/Capalivro.webp`,
+  uploadDate: "2026-12-06T00:00:00-03:00",
+  durationIso: "PT31S",
+  durationSeconds: 31,
+  width: 1080,
+  height: 1920,
+  contentUrl: `${siteUrl}/clipe.mp4`,
+  encodingFormat: "video/mp4",
+  category: "Fantasia gótica",
+  tags: [
+    "O Castelo das Marias",
+    "Clipe oficial",
+    "Romance sobrenatural",
+    "Fantasia gótica",
+    "Joaquim",
+  ],
+  uploader: "Junior Cristovam",
+  uploaderUrl: `${siteUrl}/autor/`,
+};
+
 function getBookTrailerVideoData(pageUrl) {
   return {
     "@type": "VideoObject",
     "@id": `${pageUrl}#book-trailer`,
-    name: "Clipe oficial — O Castelo das Marias",
-    description:
-      "Um vislumbre de 36 segundos pela travessia de Joaquim em O Castelo das Marias — onde sedução, magia e mistérios se entrelaçam a cada porta.",
-    thumbnailUrl: [bookCoverUrl],
-    uploadDate: "2026-11-21T00:00:00-03:00",
-    duration: "PT36S",
-    contentUrl: `${siteUrl}/clipe.mp4`,
-    encodingFormat: "video/mp4",
+    name: bookTrailerVideo.name,
+    description: bookTrailerVideo.description,
+    thumbnailUrl: [bookTrailerVideo.thumbnailUrl],
+    uploadDate: bookTrailerVideo.uploadDate,
+    duration: bookTrailerVideo.durationIso,
+    width: bookTrailerVideo.width,
+    height: bookTrailerVideo.height,
+    contentUrl: bookTrailerVideo.contentUrl,
+    encodingFormat: bookTrailerVideo.encodingFormat,
+    keywords: bookTrailerVideo.tags,
+    isFamilyFriendly: true,
     inLanguage: "pt-BR",
+    publisher: {
+      "@type": "Person",
+      "@id": `${siteUrl}/autor/#person`,
+      name: "Junior Cristovam",
+      url: `${siteUrl}/autor/`,
+    },
   };
 }
 
@@ -63,7 +121,7 @@ function getImageObject(imageUrl, metadata) {
     name: metadata.imageTitle || metadata.title,
     caption: metadata.imageTitle || metadata.title,
     description: metadata.description,
-    encodingFormat: "image/jpeg",
+    encodingFormat: imageUrl.endsWith(".webp") ? "image/webp" : "image/jpeg",
     inLanguage: "pt-BR",
   };
 }
@@ -77,6 +135,19 @@ const routeMetadata = {
     priority: "1.0",
     changefreq: "weekly",
     imageTitle: "Capa oficial de O Castelo das Marias — Romance Sobrenatural",
+    sitemapImages: [
+      sitemapImage(
+        "/Capalivro.webp",
+        "Capa oficial de O Castelo das Marias",
+        "Capa do romance sobrenatural de Junior Cristovam.",
+      ),
+      sitemapImage(
+        "/Adaga.webp",
+        "Capa da prévia dos quatro primeiros capítulos",
+        "Imagem de apresentação da leitura gratuita de O Castelo das Marias.",
+      ),
+      ...kingdomSitemapImages,
+    ],
   },
   "/comprar": {
     title: `Comprar O Castelo das Marias em PDF | ${ebookProduct.formattedPrice}`,
@@ -86,12 +157,19 @@ const routeMetadata = {
     priority: "0.9",
     changefreq: "monthly",
     imageTitle: "Compre O Castelo das Marias em e-book PDF ou edição física",
+    sitemapImages: [
+      sitemapImage(
+        "/Capalivro.webp",
+        "Capa do e-book O Castelo das Marias",
+        "Capa da edição digital em PDF de O Castelo das Marias.",
+      ),
+    ],
   },
   "/quiz": {
     title: "Quiz dos Reinos: descubra sua afinidade | Castelo das Marias",
     description:
       "Faça o quiz e descubra com qual dos quatro reinos de O Castelo das Marias sua alma ressoa: Lira, Natural, Cemitério ou Encruzilhada.",
-    image: "/Adaga.jpeg",
+    image: "/Adaga.webp",
     breadcrumbName: "Quiz dos Reinos",
     priority: "0.8",
     changefreq: "monthly",
@@ -101,27 +179,29 @@ const routeMetadata = {
     title: "Os Quatro Reinos de O Castelo das Marias",
     description:
       "Conheça os reinos da Lira, Natural, Cemitério e Encruzilhada: mundos regidos por forças ancestrais no universo de O Castelo das Marias.",
-    image: "/lira.jpeg",
+    image: "/lira.webp",
     breadcrumbName: "Os Quatro Reinos",
     priority: "0.8",
     changefreq: "monthly",
     imageTitle: "Os Quatro Reinos de O Castelo das Marias",
+    sitemapImages: kingdomSitemapImages,
   },
   "/galeria": {
     title: "Galeria de Imagens e Clipe | O Castelo das Marias",
     description:
       "Explore a galeria de O Castelo das Marias: clipe oficial, personagens, os quatro reinos e cenários que compõem o universo visual do romance.",
-    image: "/carrossel/1.jpeg",
+    image: "/carrossel/1.webp",
     breadcrumbName: "Galeria",
     priority: "0.7",
     changefreq: "monthly",
     imageTitle: "Galeria de imagens de O Castelo das Marias",
+    sitemapImages: gallerySitemapImages,
   },
   "/autor": {
     title: "Sobre o Autor: Junior Cristovam | O Castelo das Marias",
     description:
       "Conheça Junior Cristovam, autor de O Castelo das Marias, romance que une suspense, drama psicológico e fantasia sombria.",
-    image: "/autor.jpeg",
+    image: "/autor.webp",
     breadcrumbName: "Sobre o Autor",
     priority: "0.8",
     changefreq: "monthly",
@@ -134,7 +214,7 @@ const kingdomMetadata = {
     title: "Reino da Lira | Guardiã Maria Padilha | O Castelo das Marias",
     description:
       "Governado por Maria Padilha, o Reino da Lira é a morada do desejo, da música e da soberania feminina no universo de O Castelo das Marias.",
-    image: "/guardiao-padilha.jpeg",
+    image: "/guardiao-padilha.webp",
     breadcrumbName: "Reino da Lira",
     priority: "0.8",
     changefreq: "monthly",
@@ -144,7 +224,7 @@ const kingdomMetadata = {
     title: "Reino Natural | Guardião Esdras | O Castelo das Marias",
     description:
       "Sob o olhar de Esdras, o Reino Natural pulsa entre árvores milenares e forças elementais, regido pelo princípio sagrado da troca.",
-    image: "/guardiao-esdras.jpeg",
+    image: "/guardiao-esdras.webp",
     breadcrumbName: "Reino Natural",
     priority: "0.8",
     changefreq: "monthly",
@@ -154,7 +234,7 @@ const kingdomMetadata = {
     title: "Reino do Cemitério | Senhor Caveira | Castelo das Marias",
     description:
       "Conheça o Reino do Cemitério em O Castelo das Marias: um domínio de névoa, justiça e consequências, sob o julgamento do Senhor Caveira.",
-    image: "/guardiao-caveira.jpeg",
+    image: "/guardiao-caveira.webp",
     breadcrumbName: "Reino do Cemitério",
     priority: "0.8",
     changefreq: "monthly",
@@ -164,7 +244,7 @@ const kingdomMetadata = {
     title: "Reino da Encruzilhada | Guardião Sete | Castelo das Marias",
     description:
       "Conheça o Reino da Encruzilhada de O Castelo das Marias, onde caminhos e escolhas se cruzam sob a guarda do Sete da Encruzilhada.",
-    image: "/guardiao-sete.jpeg",
+    image: "/guardiao-sete.webp",
     breadcrumbName: "Reino da Encruzilhada",
     priority: "0.8",
     changefreq: "monthly",
@@ -202,7 +282,7 @@ export function getSeoMetadata(pathname) {
       ? {
           title: `Capítulo ${chapterNumber} — ${chapterTitle} | ${chapterSiteName}`,
           description: `Leia o capítulo ${chapterNumber}, “${chapterTitle}”, de O Castelo das Marias. Acompanhe Joaquim neste romance sobrenatural de Junior Cristovam.`,
-          image: "/Adaga.jpeg",
+          image: "/Adaga.webp",
           breadcrumbName: `Capítulo ${chapterNumber} — ${chapterTitle}`,
           priority: chapterNumber === 1 ? "0.9" : "0.8",
           changefreq: "monthly",
@@ -217,6 +297,13 @@ export function getSeoMetadata(pathname) {
       description: `A página que você procura não foi encontrada em ${siteName}.`,
       image: "/Capalivro.jpeg",
     };
+  const sitemapImages = metadata.sitemapImages || [
+    sitemapImage(
+      metadata.image,
+      metadata.imageTitle || metadata.title,
+      metadata.description,
+    ),
+  ];
 
   const isNotFound =
     !chapterMetadata &&
@@ -235,10 +322,10 @@ export function getSeoMetadata(pathname) {
   if (metadata.image === "/Capalivro.jpeg") {
     imageWidth = 720;
     imageHeight = 1276;
-  } else if (metadata.image === "/Adaga.jpeg") {
+  } else if (metadata.image === "/Adaga.webp") {
     imageWidth = 3038;
     imageHeight = 1376;
-  } else if (metadata.image === "/autor.jpeg") {
+  } else if (metadata.image === "/autor.webp") {
     imageWidth = 1024;
     imageHeight = 1024;
   } else if (metadata.image.startsWith("/guardiao-")) {
@@ -438,7 +525,6 @@ export function getSeoMetadata(pathname) {
           image: imageUrl,
           inLanguage: "pt-BR",
         },
-        getBookTrailerVideoData(canonicalUrl),
         createBreadcrumbList([
           ["Início", "/"],
           ["Galeria", "/galeria/"],
@@ -480,6 +566,7 @@ export function getSeoMetadata(pathname) {
     canonicalPath,
     canonicalUrl,
     imageUrl,
+    sitemapImages,
     imageWidth,
     imageHeight,
     isNotFound,

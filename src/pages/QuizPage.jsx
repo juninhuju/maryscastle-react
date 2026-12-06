@@ -306,10 +306,10 @@ const principiosReinos = {
 };
 
 const imagensReinos = {
-  Lira: "/guardiao-padilha.jpeg",
-  Encruzilhada: "/guardiao-sete.jpeg",
-  Natural: "/guardiao-esdras.jpeg",
-  Cemitério: "/guardiao-caveira.jpeg",
+  Lira: "/guardiao-padilha.webp",
+  Encruzilhada: "/guardiao-sete.webp",
+  Natural: "/guardiao-esdras.webp",
+  Cemitério: "/guardiao-caveira.webp",
 };
 
 function QuizPage() {

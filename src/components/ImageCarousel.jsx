@@ -1,41 +1,5 @@
 import { useEffect, useState } from "react";
-
-const descricoesSlides = [
-  "Joaquim atravessa uma rua antiga coberta pela névoa.",
-  "Moradores e viajantes se reúnem diante de um castelo iluminado.",
-  "Um homem de capa vermelha caminha sob a lua em uma rua deserta.",
-  "Uma figura vestida de vermelho segura um tridente em uma rua iluminada.",
-  "Um ancião compartilha a leitura com uma criança em um campo ensolarado.",
-  "Um casal se aproxima em uma sala iluminada por velas.",
-  "Um homem segura um tridente enquanto figuras o observam à luz de velas.",
-  "Um viajante encara um portal mágico no meio de uma floresta.",
-  "Figuras encapuzadas formam uma procissão em um salão antigo.",
-  "Uma mulher vestida de vermelho posa diante da lua com um tridente.",
-  "Um homem imponente conversa com mulheres em uma sala de tons púrpura.",
-  "Uma figura encapuzada contempla um cemitério sob a lua vermelha.",
-  "Três figuras encapuzadas vigiam um caminho diante de um cemitério.",
-  "Um casal troca olhares em uma igreja iluminada pelo sol.",
-  "Uma viajante de capa roxa segue por um campo em direção a um castelo.",
-  "Figuras de caveira se reúnem diante de um mausoléu.",
-  "Uma carruagem cruza uma rua antiga ao entardecer.",
-  "Um viajante encapuzado caminha entre árvores sob a lua.",
-  "Um homem participa de um ritual diante de uma árvore marcada por símbolos.",
-  "Um homem de capa vermelha percorre uma rua iluminada à noite.",
-  "Um grupo de viajantes e guerreiros se reúne diante de um castelo.",
-  "Uma figura observa um exército em uma paisagem sob a lua vermelha.",
-  "Um guardião de verde recebe visitantes em uma floresta.",
-  "Um casal encapuzado permanece junto em uma floresta à luz de velas.",
-  "Um homem corre por uma rua cercado por figuras sombrias.",
-];
-
-const slides = Array.from({ length: 25 }, (_, index) => ({
-  id: index + 1,
-  src: `/carrossel/${index + 1}.jpeg`,
-  webpSrc: `/carrossel/${index + 1}.webp`,
-  description:
-    descricoesSlides[index] ||
-    `Arte conceitual de fantasia sobrenatural do universo de O Castelo das Marias, cena ${index + 1}.`,
-}));
+import { galleryImages } from "../data/galleryImages";
 
 function ImageCarousel() {
   const [activeIndex, setActiveIndex] = useState(0);
@@ -50,7 +14,9 @@ function ImageCarousel() {
     }
 
     const timer = window.setInterval(() => {
-      setActiveIndex((currentIndex) => (currentIndex + 1) % slides.length);
+      setActiveIndex(
+        (currentIndex) => (currentIndex + 1) % galleryImages.length,
+      );
     }, 5000);
 
     return () => window.clearInterval(timer);
@@ -59,10 +25,12 @@ function ImageCarousel() {
   const goToSlide = (index) => setActiveIndex(index);
   const goToPrevious = () =>
     setActiveIndex((currentIndex) =>
-      currentIndex === 0 ? slides.length - 1 : currentIndex - 1,
+      currentIndex === 0 ? galleryImages.length - 1 : currentIndex - 1,
     );
   const goToNext = () =>
-    setActiveIndex((currentIndex) => (currentIndex + 1) % slides.length);
+    setActiveIndex(
+      (currentIndex) => (currentIndex + 1) % galleryImages.length,
+    );
 
   const handleKeyDown = (event) => {
     if (event.key === "ArrowLeft") {
@@ -75,7 +43,7 @@ function ImageCarousel() {
     }
   };
 
-  const activeSlide = slides[activeIndex];
+  const activeSlide = galleryImages[activeIndex];
 
   return (
     <section
@@ -87,21 +55,16 @@ function ImageCarousel() {
       <div className="carousel-stage">
         <div className="carousel-live" aria-live="polite" aria-atomic="true">
           <figure className="carousel-figure">
-            <picture>
-              <source srcSet={activeSlide.webpSrc} type="image/webp" />
-              <img
-                src={activeSlide.src}
-                alt={activeSlide.description}
-                className="carousel-image"
-                width="1024"
-                height="1024"
-                loading="eager"
-                decoding="async"
-              />
-            </picture>
+            <img
+              src={activeSlide.src}
+              alt={activeSlide.description}
+              className="carousel-image"
+              loading="eager"
+              decoding="async"
+            />
           </figure>
           <span className="sr-only">
-            Imagem {activeIndex + 1} de {slides.length}
+            Imagem {activeIndex + 1} de {galleryImages.length}
           </span>
         </div>
         <button
@@ -123,7 +86,7 @@ function ImageCarousel() {
         <a
           className="carousel-download"
           href={activeSlide.src}
-          download={`O-Castelo-das-Marias-imagem-${activeSlide.id}.jpeg`}
+          download={`O-Castelo-das-Marias-imagem-${activeSlide.id}.webp`}
           aria-label={`Baixar imagem ${activeSlide.id}`}
           title="Baixar esta imagem"
         >
@@ -145,7 +108,7 @@ function ImageCarousel() {
       </button>
 
       <div className="carousel-indicators" aria-label="Selecionar imagem">
-        {slides.map((slide, index) => (
+        {galleryImages.map((slide, index) => (
           <button
             key={slide.id}
             type="button"
@@ -158,7 +121,7 @@ function ImageCarousel() {
       </div>
 
       <p className="carousel-counter">
-        {activeIndex + 1} / {slides.length}
+        {activeIndex + 1} / {galleryImages.length}
       </p>
     </section>
   );
