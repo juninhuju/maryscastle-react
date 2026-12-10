@@ -53,7 +53,7 @@ export function VideoTrailerPlayer() {
           controls={hasStarted}
           playsInline
           preload="metadata"
-          poster="/Capalivro.webp"
+          poster="/clipe-poster.webp"
           width={1080}
           height={1920}
           title="Clipe oficial de O Castelo das Marias"
@@ -68,12 +68,12 @@ export function VideoTrailerPlayer() {
         {!hasStarted && !hasError && (
           <>
             <img
-              src="/Capalivro.webp"
+              src="/clipe-poster.webp"
               alt=""
               aria-hidden="true"
               className="video-trailer-poster"
-              width={720}
-              height={1276}
+              width={1080}
+              height={1920}
               decoding="async"
             />
             <button

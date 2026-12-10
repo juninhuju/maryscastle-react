@@ -3673,6 +3673,10 @@ button {
     gap: 0.6rem;
   }
 
+  .ebook-purchase-physical .book-purchase-options {
+    padding: 1.25rem 1rem 0;
+  }
+
   .ebook-purchase-product {
     grid-template-columns: minmax(0, 1fr);
     gap: 1rem;
@@ -4137,8 +4141,8 @@ button {
 
 @media (max-width: 520px) {
   .chapter-index {
-    align-items: center;
-    flex-direction: column;
+    align-items: stretch;
+    grid-auto-rows: 1fr;
     gap: 0.2rem;
   }
 
@@ -4259,8 +4263,8 @@ button {
 
 .video-trailer-frame {
   position: relative;
-  width: min(100%, 340px);
-  aspect-ratio: 720 / 1276;
+  width: min(100%, 320px);
+  aspect-ratio: 9 / 16;
   margin: 0 auto;
   overflow: hidden;
   border: 1px solid color-mix(in srgb, var(--antiquegold) 52%, transparent);
