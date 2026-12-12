@@ -17,6 +17,8 @@ export const ebookProduct = {
   formattedPrice: "R$ 19,90",
   regularPrice: "29.90",
   formattedRegularPrice: "R$ 29,90",
+  promotionValidThrough: "2026-12-31",
+  formattedPromotionValidThrough: "31/12/2026",
   pageCount: 223,
   pageSize: "Letter (21,6 × 27,9 cm)",
   fileSize: "aprox. 3,7 MB",

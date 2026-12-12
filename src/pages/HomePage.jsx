@@ -3,8 +3,8 @@ import Sinopse from "../components/Sinopse";
 import CardReino from "../components/CardReino";
 import Comentario from "../components/Comentario";
 import BookPurchaseOptions from "../components/BookPurchaseOptions";
-import EbookPromotion from "../components/EbookPromotion";
 import { VideoTrailerPlayer } from "../components/VideoTrailerSection";
+import { ebookProduct } from "../data/bookStores";
 import { reinos } from "../data/reinos";
 
 function HomePage() {
@@ -34,6 +34,13 @@ function HomePage() {
               <span>Veja qual reino chama por você</span>
             </Link>
           </div>
+          <Link className="home-launch-promo purchase-button" to="/comprar/">
+            <span>
+              Promoção de lançamento até{" "}
+              {ebookProduct.formattedPromotionValidThrough}
+            </span>
+            <strong>Comprar e-book por {ebookProduct.formattedPrice}</strong>
+          </Link>
         </div>
 
         <div className="home-cover-frame">
@@ -47,10 +54,9 @@ function HomePage() {
       <section
         className="home-commerce"
         id="compra-livro"
-        aria-label="Compre o livro físico ou o e-book em PDF"
+        aria-label="Opções para comprar a edição impressa"
       >
         <BookPurchaseOptions compact />
-        <EbookPromotion compact />
       </section>
 
       <Sinopse />

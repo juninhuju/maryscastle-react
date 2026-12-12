@@ -214,6 +214,26 @@ button {
   outline-offset: 3px;
 }
 
+.home-launch-promo {
+  max-width: 100%;
+  margin-top: 0.9rem;
+  padding: 0.65rem 1rem;
+  flex-direction: column;
+  gap: 0.25rem;
+  text-align: center;
+  text-decoration: none;
+}
+
+.home-launch-promo span {
+  color: var(--lightgolden);
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+
+.home-launch-promo strong {
+  font-family: var(--font-title);
+}
+
 .quick-action-kicker {
   color: var(--lightgolden);
   font-size: 0.7rem;
@@ -3192,7 +3212,7 @@ button {
   white-space: nowrap;
 }
 
-.home-commerce .ebook-presale-offer {
+.home-commerce .ebook-launch-offer {
   display: grid;
   grid-template-columns: auto minmax(0, 1fr);
   align-items: center;
@@ -3205,20 +3225,20 @@ button {
   background: transparent;
 }
 
-.home-commerce .ebook-presale-kicker {
+.home-commerce .ebook-launch-kicker {
   display: none;
 }
 
-.home-commerce .ebook-presale-price {
+.home-commerce .ebook-launch-price {
   gap: 0.2rem;
 }
 
-.home-commerce .ebook-presale-price > span {
+.home-commerce .ebook-launch-price > span {
   font-size: 0.75rem;
   color: var(--muted-text);
 }
 
-.home-commerce .ebook-presale-price strong {
+.home-commerce .ebook-launch-price strong {
   color: var(--lightgolden);
   font-family: var(--font-title);
   font-size: clamp(1.65rem, 2.5vw, 2rem);
@@ -3295,7 +3315,7 @@ button {
   font-size: 0.86rem;
 }
 
-.ebook-presale-offer {
+.ebook-launch-offer {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(9rem, 13rem);
   align-items: center;
@@ -3308,7 +3328,7 @@ button {
     color-mix(in srgb, var(--surface) 44%, transparent);
 }
 
-.ebook-presale-kicker {
+.ebook-launch-kicker {
   grid-column: 1 / -1;
   margin: 0;
   color: var(--lightgolden);
@@ -3318,12 +3338,12 @@ button {
   text-transform: uppercase;
 }
 
-.ebook-presale-offer .ebook-presale-kicker,
-.ebook-purchase-presale .ebook-purchase-presale-kicker {
+.ebook-launch-offer .ebook-launch-kicker,
+.ebook-purchase-launch-promotion .ebook-purchase-launch-promotion-kicker {
   grid-column: 1 / -1;
 }
 
-.ebook-presale-price {
+.ebook-launch-price {
   display: grid;
   justify-items: start;
   gap: 0.35rem;
@@ -3339,17 +3359,17 @@ button {
   width: 100%;
 }
 
-.ebook-presale-price > span,
+.ebook-launch-price > span,
 .ebook-purchase-prices > span {
   font-size: 0.82rem;
 }
 
-.ebook-presale-price del {
+.ebook-launch-price del {
   margin: 0 0.15rem;
   opacity: 0.7;
 }
 
-.ebook-presale-price strong {
+.ebook-launch-price strong {
   color: var(--lightgolden);
   font-size: clamp(2.2rem, 4vw, 2.8rem);
   font-weight: 800;
@@ -3458,20 +3478,14 @@ button {
 
 .ebook-purchase-cover {
   width: 100%;
-  aspect-ratio: 720 / 1276;
-}
-
-.ebook-purchase-cover picture {
-  display: block;
-  width: 100%;
-  height: 100%;
+  aspect-ratio: 571 / 800;
 }
 
 .ebook-purchase-cover img {
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 720 / 1276;
+  aspect-ratio: 571 / 800;
   object-fit: contain;
   border: 1px solid color-mix(in srgb, var(--antiquegold) 35%, transparent);
   border-radius: 0.45rem;
@@ -3498,7 +3512,7 @@ button {
   line-height: 1.65;
 }
 
-.ebook-purchase-presale {
+.ebook-purchase-launch-promotion {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(9rem, 13rem);
   align-items: center;
@@ -3512,7 +3526,7 @@ button {
     color-mix(in srgb, var(--surface) 44%, transparent);
 }
 
-.ebook-purchase-presale-kicker {
+.ebook-purchase-launch-promotion-kicker {
   color: var(--lightgolden);
   font-size: 0.76rem;
   font-weight: 800;
@@ -3520,15 +3534,15 @@ button {
   text-transform: uppercase;
 }
 
-.ebook-purchase-presale .ebook-delivery-note {
+.ebook-purchase-launch-promotion .ebook-delivery-note {
   font-size: 0.78rem;
 }
 
-.ebook-purchase-presale .ebook-purchase-presale-kicker {
+.ebook-purchase-launch-promotion .ebook-purchase-launch-promotion-kicker {
   grid-column: 1 / -1;
 }
 
-.ebook-purchase-presale .ebook-offer-action {
+.ebook-purchase-launch-promotion .ebook-offer-action {
   grid-column: 2;
   grid-row: 2;
   justify-items: center;
@@ -3536,11 +3550,11 @@ button {
   justify-self: center;
 }
 
-.ebook-purchase-presale .ebook-delivery-note {
+.ebook-purchase-launch-promotion .ebook-delivery-note {
   text-align: center;
 }
 
-.ebook-purchase-presale .ebook-purchase-button {
+.ebook-purchase-launch-promotion .ebook-purchase-button {
   justify-self: center;
 }
 
@@ -3683,7 +3697,7 @@ button {
   }
 
   .ebook-purchase-cover {
-    width: min(34%, 10rem);
+    width: min(55%, 12rem);
     margin: 0 auto;
   }
 
@@ -3730,33 +3744,33 @@ button {
     justify-self: start;
   }
 
-  .ebook-presale-offer {
+  .ebook-launch-offer {
     padding: 0.7rem;
   }
 
-  .ebook-presale-offer,
-  .ebook-purchase-presale {
+  .ebook-launch-offer,
+  .ebook-purchase-launch-promotion {
     grid-template-columns: minmax(0, 1fr);
     gap: 0.65rem;
     align-items: start;
   }
 
-  .ebook-purchase-presale .ebook-purchase-presale-kicker {
+  .ebook-purchase-launch-promotion .ebook-purchase-launch-promotion-kicker {
     grid-column: 1;
   }
 
-  .ebook-purchase-presale .ebook-offer-action {
+  .ebook-purchase-launch-promotion .ebook-offer-action {
     grid-column: 1;
     grid-row: auto;
   }
 
-  .ebook-purchase-presale .ebook-offer-action {
+  .ebook-purchase-launch-promotion .ebook-offer-action {
     justify-items: start;
     justify-self: stretch;
     max-width: none;
   }
 
-  .ebook-purchase-presale .ebook-offer-action .ebook-delivery-note {
+  .ebook-purchase-launch-promotion .ebook-offer-action .ebook-delivery-note {
     text-align: left;
   }
 
@@ -3790,12 +3804,12 @@ button {
     font-size: 0.68rem;
   }
 
-  .home-commerce .ebook-presale-offer {
+  .home-commerce .ebook-launch-offer {
     grid-template-columns: minmax(0, 1fr);
     gap: 0.7rem;
   }
 
-  .home-commerce .ebook-presale-price {
+  .home-commerce .ebook-launch-price {
     justify-items: center;
     text-align: center;
   }

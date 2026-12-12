@@ -5,7 +5,7 @@ import { reinos } from "./reinos";
 
 const siteName = "O Castelo das Marias";
 export const siteUrl = "https://livroocastelodasmarias.netlify.app";
-const bookCoverUrl = `${siteUrl}/Capalivro.jpeg`;
+const bookCoverUrl = `${siteUrl}/capa-uiclap.jpg`;
 
 function sitemapImage(path, title, caption) {
   return {
@@ -129,15 +129,16 @@ function getImageObject(imageUrl, metadata) {
 const routeMetadata = {
   "/": {
     title: "O Castelo das Marias | Livro PDF e físico",
-    description: `Compre O Castelo das Marias em e-book PDF por ${ebookProduct.formattedPrice} (de ${ebookProduct.formattedRegularPrice}). Pagamento à vista no cartão de crédito ou Pix.`,
-    image: "/Capalivro.jpeg",
+    description: `Promoção de lançamento: e-book PDF por ${ebookProduct.formattedPrice} até ${ebookProduct.formattedPromotionValidThrough}. Edição impressa também disponível.`,
+    image: "/og-castelo-das-marias.jpg",
     breadcrumbName: "Início",
     priority: "1.0",
     changefreq: "weekly",
-    imageTitle: "Capa oficial de O Castelo das Marias — Romance Sobrenatural",
+    imageTitle:
+      "Arte de divulgação de O Castelo das Marias, romance sobrenatural de Junior Cristovam",
     sitemapImages: [
       sitemapImage(
-        "/Capalivro.webp",
+        "/capa-uiclap.jpg",
         "Capa oficial de O Castelo das Marias",
         "Capa do romance sobrenatural de Junior Cristovam.",
       ),
@@ -151,15 +152,16 @@ const routeMetadata = {
   },
   "/comprar": {
     title: `Comprar O Castelo das Marias em PDF | ${ebookProduct.formattedPrice}`,
-    description: `Compre O Castelo das Marias em e-book PDF por ${ebookProduct.formattedPrice} (de ${ebookProduct.formattedRegularPrice}). Pagamento à vista no cartão de crédito ou Pix; entrega por e-mail após confirmação.`,
-    image: "/Capalivro.jpeg",
+    description: `E-book PDF de O Castelo das Marias por ${ebookProduct.formattedPrice} na promoção de lançamento até ${ebookProduct.formattedPromotionValidThrough}. Pagamento à vista e envio por e-mail.`,
+    image: "/og-castelo-das-marias.jpg",
     breadcrumbName: "Comprar",
     priority: "0.9",
     changefreq: "monthly",
-    imageTitle: "Compre O Castelo das Marias em e-book PDF ou edição física",
+    imageTitle:
+      "O Castelo das Marias em e-book PDF e edição impressa",
     sitemapImages: [
       sitemapImage(
-        "/Capalivro.webp",
+        "/capa-uiclap.jpg",
         "Capa do e-book O Castelo das Marias",
         "Capa da edição digital em PDF de O Castelo das Marias.",
       ),
@@ -322,6 +324,9 @@ export function getSeoMetadata(pathname) {
   if (metadata.image === "/Capalivro.jpeg") {
     imageWidth = 720;
     imageHeight = 1276;
+  } else if (metadata.image === "/og-castelo-das-marias.jpg") {
+    imageWidth = 1200;
+    imageHeight = 630;
   } else if (metadata.image === "/Adaga.webp") {
     imageWidth = 3038;
     imageHeight = 1376;
@@ -352,9 +357,10 @@ export function getSeoMetadata(pathname) {
         "@type": "Offer",
         price: ebookProduct.price,
         priceCurrency: "BRL",
+        priceValidUntil: ebookProduct.promotionValidThrough,
         availability: "https://schema.org/InStock",
         url: `${siteUrl}/comprar/`,
-        description: `E-book em formato PDF. De ${ebookProduct.formattedRegularPrice} por ${ebookProduct.formattedPrice}; pagamento à vista no cartão de crédito ou Pix.`,
+        description: `Promoção de lançamento até ${ebookProduct.formattedPromotionValidThrough}: e-book em PDF por ${ebookProduct.formattedPrice} (preço regular ${ebookProduct.formattedRegularPrice}); pagamento à vista no cartão de crédito ou Pix.`,
       },
     };
     structuredData = {
@@ -374,7 +380,7 @@ export function getSeoMetadata(pathname) {
   } else if (normalizedPath === "/comprar") {
     const bookNode = {
       ...getBookStructuredData(
-        `E-book de O Castelo das Marias em formato PDF por ${ebookProduct.formattedPrice} (de ${ebookProduct.formattedRegularPrice}).`,
+        `E-book de O Castelo das Marias em formato PDF por ${ebookProduct.formattedPrice} na promoção de lançamento até ${ebookProduct.formattedPromotionValidThrough}.`,
       ),
       bookFormat: "https://schema.org/EBook",
       numberOfPages: ebookProduct.pageCount,
@@ -383,9 +389,10 @@ export function getSeoMetadata(pathname) {
         "@type": "Offer",
         price: ebookProduct.price,
         priceCurrency: "BRL",
+        priceValidUntil: ebookProduct.promotionValidThrough,
         availability: "https://schema.org/InStock",
         url: ebookProduct.checkoutUrl,
-        description: `Pagamento à vista no cartão de crédito ou Pix. De ${ebookProduct.formattedRegularPrice} por ${ebookProduct.formattedPrice}.`,
+        description: `Promoção de lançamento até ${ebookProduct.formattedPromotionValidThrough}. De ${ebookProduct.formattedRegularPrice} por ${ebookProduct.formattedPrice}; pagamento à vista no cartão de crédito ou Pix.`,
       },
     };
     structuredData = {

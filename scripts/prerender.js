@@ -83,11 +83,16 @@ function applyMetadata(html, metadata) {
     ["property", "og:type", "website"],
     ["property", "og:url", metadata.canonicalUrl],
     ["property", "og:image", metadata.imageUrl],
+    ["property", "og:image:secure_url", metadata.imageUrl],
+    ["property", "og:image:alt", metadata.imageTitle || metadata.title],
+    ["property", "og:image:width", String(metadata.imageWidth)],
+    ["property", "og:image:height", String(metadata.imageHeight)],
     ["property", "og:locale", "pt_BR"],
     ["name", "twitter:card", "summary_large_image"],
     ["name", "twitter:title", metadata.title],
     ["name", "twitter:description", metadata.description],
     ["name", "twitter:image", metadata.imageUrl],
+    ["name", "twitter:image:alt", metadata.imageTitle || metadata.title],
   ]) {
     html = upsertMeta(html, attribute, value, content);
   }

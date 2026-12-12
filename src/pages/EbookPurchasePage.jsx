@@ -15,15 +15,12 @@ function EbookPurchasePage() {
           aria-labelledby="ebook-purchase-title"
         >
           <div className="ebook-purchase-cover">
-            <picture>
-              <source srcSet="/Capalivro.webp" type="image/webp" />
-              <img
-                src="/Capalivro.jpeg"
-                alt="Capa do livro O Castelo das Marias, de Junior Cristovam"
-                width="720"
-                height="1276"
-              />
-            </picture>
+            <img
+              src="/capa-uiclap.jpg"
+              alt="Capa do livro O Castelo das Marias, de Junior Cristovam"
+              width="571"
+              height="800"
+            />
           </div>
 
           <div className="ebook-purchase-copy">
@@ -36,11 +33,12 @@ function EbookPurchasePage() {
               formato.
             </p>
             <div
-              className="ebook-purchase-presale"
-              aria-label={`De ${ebookProduct.formattedRegularPrice} por ${ebookProduct.formattedPrice}`}
+              className="ebook-purchase-launch-promotion"
+              aria-label={`Promoção de lançamento: de ${ebookProduct.formattedRegularPrice} por ${ebookProduct.formattedPrice} até ${ebookProduct.formattedPromotionValidThrough}`}
             >
-              <span className="ebook-purchase-presale-kicker">
-                Oferta especial do e-book
+              <span className="ebook-purchase-launch-promotion-kicker">
+                Promoção de lançamento até{" "}
+                {ebookProduct.formattedPromotionValidThrough}
               </span>
               <p className="ebook-purchase-prices">
                 <span>

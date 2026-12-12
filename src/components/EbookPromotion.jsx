@@ -9,16 +9,21 @@ function EbookPromotion({ compact = false }) {
     >
       <div className="ebook-promotion-copy">
         <p className="section-kicker">
-          {compact ? "Edição digital · oferta especial" : "O Castelo das Marias"}
+          {compact
+            ? "Edição digital · promoção de lançamento"
+            : "O Castelo das Marias"}
         </p>
         <h2 id="ebook-promotion-title">E-book em PDF</h2>
         <p>
           Formato PDF · {ebookProduct.pageCount} páginas · envio por e-mail
         </p>
       </div>
-      <div className="ebook-presale-offer">
-        <p className="ebook-presale-kicker">Oferta especial do e-book</p>
-        <p className="ebook-presale-price">
+      <div className="ebook-launch-offer">
+        <p className="ebook-launch-kicker">
+          Promoção de lançamento até{" "}
+          {ebookProduct.formattedPromotionValidThrough}
+        </p>
+        <p className="ebook-launch-price">
           <span>
             De <del>{ebookProduct.formattedRegularPrice}</del> por
           </span>
@@ -28,7 +33,7 @@ function EbookPromotion({ compact = false }) {
           <Link
             className="ebook-buy-button purchase-button"
             to="/comprar/"
-            aria-label={`Ver detalhes do e-book em formato PDF, de ${ebookProduct.formattedRegularPrice} por ${ebookProduct.formattedPrice}.`}
+            aria-label={`Ver detalhes do e-book em formato PDF, de ${ebookProduct.formattedRegularPrice} por ${ebookProduct.formattedPrice} na promoção de lançamento até ${ebookProduct.formattedPromotionValidThrough}.`}
           >
             Ver detalhes do e-book
           </Link>
