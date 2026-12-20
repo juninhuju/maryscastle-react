@@ -12,7 +12,9 @@ function HomePage() {
     <main className="container-fluid page-home">
       <section className="home-hero" aria-labelledby="home-title">
         <div className="home-hero-copy">
-          <p className="section-kicker">Romance sobrenatural · fantasia gótica</p>
+          <p className="section-kicker">
+            Fantasia gótica brasileira · romance sobrenatural
+          </p>
           <h1 id="home-title">O Castelo das Marias</h1>
           <p className="lead home-lead">
             Consumido pela dor da traição da esposa e por uma sede implacável de
@@ -20,6 +22,9 @@ function HomePage() {
             universo paralelo regido por quatro reinos misteriosos, ele descobre
             que o amor traído, o rancor e os desejos ocultos cobram um preço onde
             a própria alma é a moeda de troca.
+          </p>
+          <p className="home-signature">
+            Quem entra encontra o que carrega consigo.
           </p>
 
           <div className="home-quick-actions" aria-label="Comece por aqui">

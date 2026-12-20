@@ -177,11 +177,17 @@ button {
 
 .home-lead {
   max-width: 680px;
-  margin: 0 0 1.75rem;
+  margin: 0 0 0.65rem;
   padding: 0;
   font-size: 1rem;
   line-height: 1.8;
   text-align: left;
+}
+
+.home-signature {
+  margin: 0 0 1.75rem;
+  color: var(--lightgolden);
+  font-style: italic;
 }
 
 .home-quick-actions {
@@ -2189,7 +2195,7 @@ button {
   }
 
   .home-lead {
-    margin-bottom: 1.25rem;
+    margin-bottom: 0.65rem;
     font-size: 0.94rem;
     line-height: 1.7;
   }
@@ -4085,6 +4091,16 @@ button {
   transition: width 0.25s ease;
 }
 
+.quiz-item {
+  width: 100%;
+  max-width: 760px;
+  margin-inline: auto;
+}
+
+.quiz-form .quiz-options {
+  max-width: none;
+}
+
 .quiz-navigation {
   display: flex;
   justify-content: space-between;
@@ -4163,6 +4179,10 @@ button {
     flex-wrap: wrap;
     gap: 0.25rem 0.4rem;
     text-align: center;
+  }
+
+  .home-launch-promo {
+    width: 100%;
   }
 
   .quick-action-kicker {

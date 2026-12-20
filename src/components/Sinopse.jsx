@@ -28,7 +28,7 @@ function Sinopse() {
         negar.
       </p>
       <p>
-        Neste romance sensual e aterrorizante, o fantástico se entrelaça ao
+        Neste romance sombrio e aterrorizante, o fantástico se entrelaça ao
         drama humano, revelando que o verdadeiro horror não está nas criaturas
         do além, mas na luta contra aquilo que arde dentro de nós.
       </p>

@@ -27,7 +27,8 @@ function EbookPurchasePage() {
             <p className="section-kicker">E-book · edição digital</p>
             <h1 id="ebook-purchase-title">O Castelo das Marias — e-book</h1>
             <p className="ebook-purchase-description">
-              Romance sobrenatural e fantasia gótica de Junior Cristovam.
+              Fantasia gótica brasileira e romance sobrenatural de Junior
+              Cristovam.
               Edição digital em formato PDF, com {ebookProduct.pageCount}{" "}
               páginas, para leitura em dispositivos compatíveis com esse
               formato.

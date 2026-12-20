@@ -4,13 +4,13 @@
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://livroocastelodasmarias.netlify.app/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://livroocastelodasmarias.netlify.app/capa-uiclap.jpg</image:loc>
       <image:title>Capa oficial de O Castelo das Marias</image:title>
-      <image:caption>Capa do romance sobrenatural de Junior Cristovam.</image:caption>
+      <image:caption>Capa do livro O Castelo das Marias, fantasia gótica brasileira e romance sobrenatural de Junior Cristovam.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://livroocastelodasmarias.netlify.app/Adaga.webp</image:loc>
@@ -25,7 +25,7 @@
     <image:image>
       <image:loc>https://livroocastelodasmarias.netlify.app/natural.webp</image:loc>
       <image:title>Reino Natural — O Castelo das Marias</image:title>
-      <image:caption>Sob o olhar atento de Esdras, o Reino Natural pulsa entre árvores milenares e águas misteriosas. É o refúgio onde magos e feiticeiros transmutam energias, cientes de que na natureza nada é dado — tudo é troca.</image:caption>
+      <image:caption>Sob o olhar atento de Esdras, o Reino Natural pulsa entre árvores milenares e águas misteriosas. É o refúgio onde magos e feiticeiros mobilizam as forças da natureza, cientes de que na natureza nada é dado: tudo é troca.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://livroocastelodasmarias.netlify.app/cemiterio.webp</image:loc>
@@ -38,17 +38,18 @@
       <image:caption>Governado pelo Guardião Sete, o Reino da Encruzilhada é o ponto de encontro de todos os destinos. Entre ruas ardentes e capas que cortam a noite, você é livre para escolher, mas não para escapar das consequências.</image:caption>
     </image:image>
     <video:video>
-      <video:thumbnail_loc>https://livroocastelodasmarias.netlify.app/Capalivro.webp</video:thumbnail_loc>
+      <video:thumbnail_loc>https://livroocastelodasmarias.netlify.app/clipe-poster.webp</video:thumbnail_loc>
       <video:title>Clipe oficial — O Castelo das Marias</video:title>
       <video:description>Um vislumbre de 31 segundos pela travessia de Joaquim em O Castelo das Marias — onde sedução, magia e mistérios se entrelaçam a cada porta.</video:description>
       <video:content_loc>https://livroocastelodasmarias.netlify.app/clipe.mp4</video:content_loc>
       <video:duration>31</video:duration>
       <video:publication_date>2026-12-06T00:00:00-03:00</video:publication_date>
-      <video:category>Fantasia gótica</video:category>
+      <video:category>Fantasia gótica brasileira</video:category>
       <video:tag>O Castelo das Marias</video:tag>
       <video:tag>Clipe oficial</video:tag>
-      <video:tag>Romance sobrenatural</video:tag>
+      <video:tag>Fantasia gótica brasileira</video:tag>
       <video:tag>Fantasia gótica</video:tag>
+      <video:tag>Romance sobrenatural</video:tag>
       <video:tag>Joaquim</video:tag>
       <video:uploader info="https://livroocastelodasmarias.netlify.app/autor/">Junior Cristovam</video:uploader>
       <video:family_friendly>yes</video:family_friendly>
@@ -56,7 +57,7 @@
   </url>
   <url>
     <loc>https://livroocastelodasmarias.netlify.app/comprar/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -67,51 +68,51 @@
   </url>
   <url>
     <loc>https://livroocastelodasmarias.netlify.app/livro/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
       <image:loc>https://livroocastelodasmarias.netlify.app/Adaga.webp</image:loc>
       <image:title>Capítulo 1 — Onde o Sangue Beija a Seda | O Castelo das Marias</image:title>
-      <image:caption>Leia o capítulo 1, “Onde o Sangue Beija a Seda”, de O Castelo das Marias. Acompanhe Joaquim neste romance sobrenatural de Junior Cristovam.</image:caption>
+      <image:caption>Leia o capítulo 1, “Onde o Sangue Beija a Seda”, de O Castelo das Marias. Acompanhe Joaquim nesta fantasia gótica brasileira de Junior Cristovam.</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://livroocastelodasmarias.netlify.app/livro/2/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://livroocastelodasmarias.netlify.app/Adaga.webp</image:loc>
       <image:title>Capítulo 2 — Faminto de Desejo | O Castelo das Marias</image:title>
-      <image:caption>Leia o capítulo 2, “Faminto de Desejo”, de O Castelo das Marias. Acompanhe Joaquim neste romance sobrenatural de Junior Cristovam.</image:caption>
+      <image:caption>Leia o capítulo 2, “Faminto de Desejo”, de O Castelo das Marias. Acompanhe Joaquim nesta fantasia gótica brasileira de Junior Cristovam.</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://livroocastelodasmarias.netlify.app/livro/3/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://livroocastelodasmarias.netlify.app/Adaga.webp</image:loc>
       <image:title>Capítulo 3 — Entre Covas e Promessas | O Castelo das Marias</image:title>
-      <image:caption>Leia o capítulo 3, “Entre Covas e Promessas”, de O Castelo das Marias. Acompanhe Joaquim neste romance sobrenatural de Junior Cristovam.</image:caption>
+      <image:caption>Leia o capítulo 3, “Entre Covas e Promessas”, de O Castelo das Marias. Acompanhe Joaquim nesta fantasia gótica brasileira de Junior Cristovam.</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://livroocastelodasmarias.netlify.app/livro/4/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://livroocastelodasmarias.netlify.app/Adaga.webp</image:loc>
       <image:title>Capítulo 4 — Ao cair da verdade | O Castelo das Marias</image:title>
-      <image:caption>Leia o capítulo 4, “Ao cair da verdade”, de O Castelo das Marias. Acompanhe Joaquim neste romance sobrenatural de Junior Cristovam.</image:caption>
+      <image:caption>Leia o capítulo 4, “Ao cair da verdade”, de O Castelo das Marias. Acompanhe Joaquim nesta fantasia gótica brasileira de Junior Cristovam.</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://livroocastelodasmarias.netlify.app/quiz/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -122,7 +123,7 @@
   </url>
   <url>
     <loc>https://livroocastelodasmarias.netlify.app/reinos/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -133,7 +134,7 @@
     <image:image>
       <image:loc>https://livroocastelodasmarias.netlify.app/natural.webp</image:loc>
       <image:title>Reino Natural — O Castelo das Marias</image:title>
-      <image:caption>Sob o olhar atento de Esdras, o Reino Natural pulsa entre árvores milenares e águas misteriosas. É o refúgio onde magos e feiticeiros transmutam energias, cientes de que na natureza nada é dado — tudo é troca.</image:caption>
+      <image:caption>Sob o olhar atento de Esdras, o Reino Natural pulsa entre árvores milenares e águas misteriosas. É o refúgio onde magos e feiticeiros mobilizam as forças da natureza, cientes de que na natureza nada é dado: tudo é troca.</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://livroocastelodasmarias.netlify.app/cemiterio.webp</image:loc>
@@ -148,7 +149,7 @@
   </url>
   <url>
     <loc>https://livroocastelodasmarias.netlify.app/lira/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -159,7 +160,7 @@
   </url>
   <url>
     <loc>https://livroocastelodasmarias.netlify.app/natural/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -170,7 +171,7 @@
   </url>
   <url>
     <loc>https://livroocastelodasmarias.netlify.app/cemiterio/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -181,7 +182,7 @@
   </url>
   <url>
     <loc>https://livroocastelodasmarias.netlify.app/encruzilhada/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -192,18 +193,18 @@
   </url>
   <url>
     <loc>https://livroocastelodasmarias.netlify.app/autor/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://livroocastelodasmarias.netlify.app/autor.webp</image:loc>
       <image:title>Junior Cristovam — Autor de O Castelo das Marias</image:title>
-      <image:caption>Conheça Junior Cristovam, autor de O Castelo das Marias, romance que une suspense, drama psicológico e fantasia sombria.</image:caption>
+      <image:caption>Conheça Junior Cristovam, escritor brasileiro de fantasia gótica e autor de O Castelo das Marias, romance que une sobrenatural, suspense e drama psicológico.</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://livroocastelodasmarias.netlify.app/galeria/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image>

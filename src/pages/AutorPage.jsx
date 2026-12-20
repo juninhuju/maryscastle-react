@@ -6,7 +6,7 @@ function AutorPage() {
       <p className="section-kicker page-kicker">Por trás do universo</p>
       <h1>Junior Cristovam</h1>
       <p className="lead author-intro">
-        Escritor brasileiro de fantasia e autor do romance{" "}
+        Escritor brasileiro de fantasia gótica e autor do romance{" "}
         <em>O Castelo das Marias</em>. Em sua obra de estreia, mistura fantasia,
         sobrenatural, suspense e drama psicológico para criar um universo
         repleto de mistérios, escolhas e conflitos humanos.
@@ -15,7 +15,7 @@ function AutorPage() {
       <figure className="author-figure">
         <img
           src="/autor.webp"
-          alt="Junior Cristovam, escritor brasileiro autor do romance de fantasia O Castelo das Marias"
+          alt="Junior Cristovam, escritor brasileiro de fantasia gótica e autor do romance O Castelo das Marias"
           className="author-photo"
           width="1024"
           height="1024"

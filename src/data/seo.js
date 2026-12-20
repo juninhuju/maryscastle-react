@@ -40,7 +40,7 @@ function getBookStructuredData(description) {
     description,
     url: `${siteUrl}/`,
     image: bookCoverUrl,
-    genre: ["Romance sobrenatural", "Fantasia gótica"],
+    genre: ["Fantasia gótica brasileira", "Romance sobrenatural"],
     author: {
       "@type": "Person",
       "@id": `${siteUrl}/autor/#person`,
@@ -55,7 +55,7 @@ export const bookTrailerVideo = {
   name: "Clipe oficial — O Castelo das Marias",
   description:
     "Um vislumbre de 31 segundos pela travessia de Joaquim em O Castelo das Marias — onde sedução, magia e mistérios se entrelaçam a cada porta.",
-  thumbnailUrl: `${siteUrl}/Capalivro.webp`,
+  thumbnailUrl: `${siteUrl}/clipe-poster.webp`,
   uploadDate: "2026-12-06T00:00:00-03:00",
   durationIso: "PT31S",
   durationSeconds: 31,
@@ -63,12 +63,13 @@ export const bookTrailerVideo = {
   height: 1920,
   contentUrl: `${siteUrl}/clipe.mp4`,
   encodingFormat: "video/mp4",
-  category: "Fantasia gótica",
+  category: "Fantasia gótica brasileira",
   tags: [
     "O Castelo das Marias",
     "Clipe oficial",
-    "Romance sobrenatural",
+    "Fantasia gótica brasileira",
     "Fantasia gótica",
+    "Romance sobrenatural",
     "Joaquim",
   ],
   uploader: "Junior Cristovam",
@@ -135,12 +136,12 @@ const routeMetadata = {
     priority: "1.0",
     changefreq: "weekly",
     imageTitle:
-      "Arte de divulgação de O Castelo das Marias, romance sobrenatural de Junior Cristovam",
+      "Arte de divulgação de O Castelo das Marias, fantasia gótica brasileira de Junior Cristovam",
     sitemapImages: [
       sitemapImage(
         "/capa-uiclap.jpg",
         "Capa oficial de O Castelo das Marias",
-        "Capa do romance sobrenatural de Junior Cristovam.",
+        "Capa do livro O Castelo das Marias, fantasia gótica brasileira e romance sobrenatural de Junior Cristovam.",
       ),
       sitemapImage(
         "/Adaga.webp",
@@ -202,7 +203,7 @@ const routeMetadata = {
   "/autor": {
     title: "Sobre o Autor: Junior Cristovam | O Castelo das Marias",
     description:
-      "Conheça Junior Cristovam, autor de O Castelo das Marias, romance que une suspense, drama psicológico e fantasia sombria.",
+      "Conheça Junior Cristovam, escritor brasileiro de fantasia gótica e autor de O Castelo das Marias, romance que une sobrenatural, suspense e drama psicológico.",
     image: "/autor.webp",
     breadcrumbName: "Sobre o Autor",
     priority: "0.8",
@@ -283,7 +284,7 @@ export function getSeoMetadata(pathname) {
     chapterMatch && chapterTitle
       ? {
           title: `Capítulo ${chapterNumber} — ${chapterTitle} | ${chapterSiteName}`,
-          description: `Leia o capítulo ${chapterNumber}, “${chapterTitle}”, de O Castelo das Marias. Acompanhe Joaquim neste romance sobrenatural de Junior Cristovam.`,
+          description: `Leia o capítulo ${chapterNumber}, “${chapterTitle}”, de O Castelo das Marias. Acompanhe Joaquim nesta fantasia gótica brasileira de Junior Cristovam.`,
           image: "/Adaga.webp",
           breadcrumbName: `Capítulo ${chapterNumber} — ${chapterTitle}`,
           priority: chapterNumber === 1 ? "0.9" : "0.8",
