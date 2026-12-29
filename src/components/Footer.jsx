@@ -28,7 +28,7 @@ function Footer() {
               className="footer-link"
               href="https://www.instagram.com/ocastelodasmarias/"
               target="_blank"
-              rel="noreferrer"
+              rel="noreferrer me"
               aria-label="Instagram: @ocastelodasmarias"
               title="Instagram: @ocastelodasmarias"
             >
@@ -42,7 +42,7 @@ function Footer() {
               className="footer-link"
               href="https://www.tiktok.com/@ocastelodasmariaslivro/"
               target="_blank"
-              rel="noreferrer"
+              rel="noreferrer me"
               aria-label="TikTok: @ocastelodasmariaslivro"
               title="TikTok: @ocastelodasmariaslivro"
             >
@@ -52,6 +52,38 @@ function Footer() {
                 aria-hidden="true"
               >
                 <path d="M19.6 8.1a7.1 7.1 0 0 1-4.3-1.4v8.1a6.1 6.1 0 1 1-5.3-6.1v3.4a2.8 2.8 0 1 0 1.9 2.7V2.5h3.4c.2 2.4 1.8 4.3 4.3 4.6v3.4Z" />
+              </svg>
+            </a>
+            <a
+              className="footer-link"
+              href="https://www.youtube.com/@ocastelodasmarias"
+              target="_blank"
+              rel="noreferrer me"
+              aria-label="YouTube: @ocastelodasmarias"
+              title="YouTube: @ocastelodasmarias"
+            >
+              <svg className="footer-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="2.5" y="5" width="19" height="14" rx="4" />
+                <polygon
+                  className="footer-icon-dot"
+                  points="10,8.75 16,12 10,15.25"
+                />
+              </svg>
+            </a>
+            <a
+              className="footer-link"
+              href="https://www.facebook.com/ocastelodasmariaslivro/"
+              target="_blank"
+              rel="noreferrer me"
+              aria-label="Facebook: @ocastelodasmariaslivro"
+              title="Facebook: @ocastelodasmariaslivro"
+            >
+              <svg
+                className="footer-icon footer-icon-facebook"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+              >
+                <path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2v-2c0-.9.3-1.5 1.6-1.5h1.7V4.2c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.2H7.3v3.2h2.8V22h3.4Z" />
               </svg>
             </a>
             <a

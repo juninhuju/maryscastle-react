@@ -6,6 +6,12 @@ import { reinos } from "./reinos";
 const siteName = "O Castelo das Marias";
 export const siteUrl = "https://livroocastelodasmarias.netlify.app";
 const bookCoverUrl = `${siteUrl}/capa-uiclap.jpg`;
+const socialProfiles = [
+  "https://www.instagram.com/ocastelodasmarias/",
+  "https://www.tiktok.com/@ocastelodasmariaslivro/",
+  "https://www.youtube.com/@ocastelodasmarias",
+  "https://www.facebook.com/ocastelodasmariaslivro/",
+];
 
 function sitemapImage(path, title, caption) {
   return {
@@ -46,6 +52,7 @@ function getBookStructuredData(description) {
       "@id": `${siteUrl}/autor/#person`,
       name: "Junior Cristovam",
       url: `${siteUrl}/autor/`,
+      sameAs: socialProfiles,
     },
     inLanguage: "pt-BR",
   };
@@ -373,6 +380,7 @@ export function getSeoMetadata(pathname) {
           name: siteName,
           url: `${siteUrl}/`,
           inLanguage: "pt-BR",
+          sameAs: socialProfiles,
         },
         bookNode,
         getBookTrailerVideoData(`${siteUrl}/`),
@@ -464,10 +472,7 @@ export function getSeoMetadata(pathname) {
           description: metadata.description,
           url: canonicalUrl,
           image: imageUrl,
-          sameAs: [
-            "https://www.instagram.com/ocastelodasmarias/",
-            "https://www.tiktok.com/@ocastelodasmariaslivro/",
-          ],
+          sameAs: socialProfiles,
         },
         createBreadcrumbList([
           ["Início", "/"],

@@ -1569,7 +1569,8 @@ button {
   stroke: none;
 }
 
-.footer-icon-tiktok {
+.footer-icon-tiktok,
+.footer-icon-facebook {
   fill: var(--lightgolden);
   stroke: none;
 }
@@ -4161,7 +4162,7 @@ button {
 @media (max-width: 768px) {
   .footer-links {
     justify-content: center;
-    flex-wrap: nowrap;
+    flex-wrap: wrap;
   }
 }
 
